@@ -1,0 +1,1 @@
+As a fork from [MrCrayfish's Gun Mod](https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod), JEG aims to implement guns to Minecraft in a survival friendly way, while also keeping the gun design aesthetically pleasing and similar to Minecraft's style!
