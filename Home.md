@@ -4,8 +4,7 @@
 
 ***
 ![Getting Started Section](https://imgur.com/SHABv2A.png)
-
-![Recipes Section](https://imgur.com/jNhJlsg.png)
+<p align="center">It can be quite confusing to start on JEG, but it's easier than you'd think! The guide to get started is <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Getting_Started!">here</a>.</p>
 
 ![Bestiary Section](https://imgur.com/6dep2M6.png)
 
