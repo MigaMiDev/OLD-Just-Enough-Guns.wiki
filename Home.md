@@ -3,6 +3,7 @@
 <p align="center">As a fork from <a href="https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod">MrCrayfish's Gun Mod</a>, Just Enough Guns aims to implement guns to Minecraft in a survival friendly way, while also keeping the gun design aesthetically pleasing and similar to Minecraft's style!</p>
 
 ***
+![Getting Started Section](https://imgur.com/SHABv2A.png)
 
 ![Recipes Section](https://imgur.com/jNhJlsg.png)
 
