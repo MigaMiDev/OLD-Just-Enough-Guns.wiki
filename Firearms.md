@@ -1,29 +1,29 @@
 # Pistols
-* <a href="">Revolver</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
 
 # Rifle
-* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms">Semi Auto Rifle</a>
-* <a href="">Assault Rifle</a>
-* <a href="">Burst Rifle</a>
-* <a href="">Combat Rifle</a>
-* <a href="">Bolt Action Rifle</a>
-* <a href="">Infantry Rifle</a>
-* <a href="">Service Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Semi-Auto-Rifle">Semi Auto Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Assault-Rifle">Assault Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Burst-Rifle">Burst Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Combat-Rifle">Combat Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Bolt-Action-Rifle">Bolt Action Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Infantry-Rifle">Infantry Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Service-Rifle">Service Rifle</a>
 
 # Shotguns
-* <a href="">Waterpipe Shotgun</a>
-* <a href="">Double Barrel Shotgun</a>
-* <a href="">Pump Shotgun</a>
-* <a href="">Repeating Shotgun</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Waterpipe Shotgun">Waterpipe Shotgun</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Double-Shotgun">Double Barrel Shotgun</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Pump-Shotgun">Pump Shotgun</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repeating-Shotgun">Repeating Shotgun</a>
 
 # Spectre Weapons
-* <a href="">Blossom Rifle</a>
-* <a href="">Holy Shotgun</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blossom-Rifle">Blossom Rifle</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holy-Shotgun">Holy Shotgun</a>
 
 # Water Weapons
-* <a href="">Atlantean Spear</a>
-* <a href="">Typhoonee</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean Spear">Atlantean Spear</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Typhoonee">Typhoonee</a>
 
 # Hell Weapons
-* <a href="">Höllenfire MKII</a>
-* <a href="">Soulhunter MKII</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hoellenfire-MKII">Höllenfire MKII</a>
+* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Soulhunter-MKII">Soulhunter MKII</a>
