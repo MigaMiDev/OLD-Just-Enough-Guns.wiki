@@ -16,14 +16,14 @@
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Pump-Shotgun">Pump Shotgun</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repeating-Shotgun">Repeating Shotgun</a>
 
-# Spectre Weapons
+## Spectre Weapons
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blossom-Rifle">Blossom Rifle</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holy-Shotgun">Holy Shotgun</a>
 
-# Water Weapons
+## Water Weapons
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean Spear">Atlantean Spear</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Typhoonee">Typhoonee</a>
 
-# Hell Weapons
+## Hell Weapons
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hoellenfire-MKII">Höllenfire MKII</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Soulhunter-MKII">Soulhunter MKII</a>
