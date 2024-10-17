@@ -1,3 +1,4 @@
+![bayonetupdate](https://github.com/user-attachments/assets/a54cde46-d9ce-4510-9490-d60036f4315b)
 ## Pistols
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
 
