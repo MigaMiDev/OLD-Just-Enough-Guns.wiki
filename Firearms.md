@@ -1,7 +1,7 @@
-# Pistols
+## Pistols
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
 
-# Rifle
+## Rifle
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Semi-Auto-Rifle">Semi Auto Rifle</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Assault-Rifle">Assault Rifle</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Burst-Rifle">Burst Rifle</a>
@@ -10,7 +10,7 @@
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Infantry-Rifle">Infantry Rifle</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Service-Rifle">Service Rifle</a>
 
-# Shotguns
+## Shotguns
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Waterpipe Shotgun">Waterpipe Shotgun</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Double-Shotgun">Double Barrel Shotgun</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Pump-Shotgun">Pump Shotgun</a>
