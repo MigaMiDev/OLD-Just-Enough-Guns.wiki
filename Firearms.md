@@ -1,10 +1,10 @@
-## Pistols
+# Pistols
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
 
 ![Revolver](https://github.com/user-attachments/assets/6b90943b-0ae3-4749-86bc-17915e11a78f)
 
 
-## Rifle
+# Rifle
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Semi-Auto-Rifle">Semi Auto Rifle</a>
 
 ![Semi Auto Rifle](https://github.com/user-attachments/assets/c6720ce5-8af2-4b16-87ae-507631dc0792)
@@ -46,13 +46,31 @@
 ![service_rifle geo](https://github.com/user-attachments/assets/7b5f6b98-461a-40bb-94db-f58853e51492)
 
 
-## Shotguns
+# Shotguns
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Waterpipe Shotgun">Waterpipe Shotgun</a>
+
+![Waterpipe Shotgun](https://github.com/user-attachments/assets/f0a2ff6b-5835-492a-9143-bfb980691d64)
+
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Double-Shotgun">Double Barrel Shotgun</a>
+
+![Double Barrel Shotgun](https://github.com/user-attachments/assets/935d68b4-0273-4d2e-bb1d-f94bf6a7cf1b)
+
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Pump-Shotgun">Pump Shotgun</a>
+
+![Pump Shotgun](https://github.com/user-attachments/assets/bd9f5c3c-a220-4989-9060-f3c366080d69)
+
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repeating-Shotgun">Repeating Shotgun</a>
 
-## Spectre Weapons
+![Repeating Shotgun](https://github.com/user-attachments/assets/98b5f935-93e6-480b-b7da-c9c24be319c8)
+
+
+# Spectre Weapons
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blossom-Rifle">Blossom Rifle</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holy-Shotgun">Holy Shotgun</a>
 
@@ -62,4 +80,11 @@
 
 ## Hell Weapons
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hoellenfire-MKII">Höllenfire MKII</a>
+
+![Höllenfire MKII](https://github.com/user-attachments/assets/8e2cefd5-b31c-474d-966d-3a8ee23b870d)
+
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Soulhunter-MKII">Soulhunter MKII</a>
+
+![Soulhunter MKII](https://github.com/user-attachments/assets/897aabb4-2b7e-4b12-b61e-76460721e060)
