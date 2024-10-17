@@ -3,7 +3,7 @@
 ### Technical
 ```
 Firemode:          Semi-Auto
-Damage:            5
+Damage:            5 Health
 ```
 
 ### Ammunition
