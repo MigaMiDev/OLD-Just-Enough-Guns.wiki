@@ -6,21 +6,25 @@ Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/
 
 
 ### Technical
-
+```
 Firemode:          Semi-Auto
 Damage:            5 Health
+```
 
-Ammunition
+### Ammunition
+```
 Type:              Pistol Ammo
 Capacity:          8 Rounds
 Advantage:         None
 Reload Type:       Single Shot
+```
 
-Available Attachments
+### Available Attachments
+```
 Magazine:          None
 Scope:             None
 Stock:             Makeshift Stock
 Barrel:            Silencer
 Underbarrel:       None
-
+```
 
