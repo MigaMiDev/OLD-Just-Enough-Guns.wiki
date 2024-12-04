@@ -24,7 +24,7 @@ Reload Type:       Single Shot
 Magazine:          None
 Scope:             None
 Stock:             Makeshift Stock
-Barrel:            Silencer, Explosive Muzzle, Trumpet
+Barrel:            Any
 Underbarrel:       None
 Visual:            None
 ```
