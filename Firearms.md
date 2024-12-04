@@ -96,5 +96,5 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hyper-Sonic-Cannon">Hyper-Sonic Cannon</a>
 
 ## Misc Weapons
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare-Gun">Flare Fun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare-Gun">Flare Gun</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket-Launcher">Rocket Launcher</a>
