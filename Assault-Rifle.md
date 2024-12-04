@@ -24,5 +24,5 @@ Scope:             Any
 Stock:             Makeshift Stock
 Barrel:            Any
 Underbarrel:       Any
-Visual:            Any
+Sidebarrel:            Any
 ```
