@@ -14,7 +14,7 @@ Damage:            24 Health
 Type:              Handmade Shell
 Capacity:          2 Rounds
 Advantage:         None
-Reload Type:       Single Shot
+Reload Type:       Handloaded
 ```
 
 ### Available Attachments
@@ -24,5 +24,5 @@ Scope:             None
 Stock:             Makeshift Stock
 Barrel:            None
 Underbarrel:       None
-Visual:            None
+Sidebarrel:        None
 ```
