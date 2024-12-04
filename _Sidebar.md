@@ -5,7 +5,13 @@
 
 ### Items
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms">Firearms</a>
-  * [Test](https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#pistols)
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#pistols">Pistols</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#rifles">Rifles</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#shotguns">Shotguns</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#spectre-weapons">Spectre Weapons</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#fire-weapons">Fire Weapons</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#sculk-weapons">Sculk Weapons</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#misc-weapons">Misc Weapons</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments">Attachments</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
