@@ -91,4 +91,10 @@
 
 
 ## Sculk Weapons
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean Spear">Atlantean Spear</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Sub-Sonic-Rifle">Sub-Sonic Rifle</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Super-Sonic-Shotgun">Super-Sonic Shotgun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hyper-Sonic-Cannon">Hyper-Sonic Cannon</a>
+
+## Misc Weapons
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare-Gun">Flare Fun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket-Launcher">Rocket Launcher</a>
