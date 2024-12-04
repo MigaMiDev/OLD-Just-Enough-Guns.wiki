@@ -3,6 +3,13 @@
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
 
 
+### Crafting Materials
+```
+16 Gunnite Ingots
+8 Sandstone
+60 Scrap
+```
+
 ### Technical
 ```
 Firemode:          Automatic
