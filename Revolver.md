@@ -16,7 +16,7 @@ Damage:            5 Health
 Type:              Pistol Ammo
 Capacity:          8 Rounds
 Advantage:         None
-Reload Type:       Single Shot
+Reload Type:       Handloaded
 ```
 
 ### Available Attachments
@@ -26,6 +26,6 @@ Scope:             None
 Stock:             Makeshift Stock
 Barrel:            Any
 Underbarrel:       None
-Visual:            None
+Sidebarrel:            None
 ```
 
