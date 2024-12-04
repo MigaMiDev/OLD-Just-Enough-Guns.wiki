@@ -1,7 +1,16 @@
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+The Blueprint can be obtained via fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>
 
+
+### Crafting Materials
+```
+16 Iron Ingots
+16 Gunmetal Ingots
+32 Wooden Planks
+1 Lever
+18 Scrap
+```
 
 ### Technical
 ```
