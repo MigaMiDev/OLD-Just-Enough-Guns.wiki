@@ -1,7 +1,14 @@
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a>
 
+
+### Crafting Materials
+```
+14 Gunmetal Ingots
+10 Gunpowder
+40 Scrap
+```
 
 ### Technical
 ```
