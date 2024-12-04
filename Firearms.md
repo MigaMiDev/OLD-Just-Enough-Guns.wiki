@@ -78,7 +78,7 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean-Spear">Atlantean Spear</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Typhoonee">Typhoonee</a>
 
-## Hell Weapons
+## Fire Weapons
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Höllenfire-MKII">Höllenfire MKII</a>
 
 ![Höllenfire MKII](https://github.com/user-attachments/assets/8e2cefd5-b31c-474d-966d-3a8ee23b870d)
