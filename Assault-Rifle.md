@@ -1,6 +1,6 @@
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a>
+Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a>
 
 
 ### Crafting Materials
