@@ -1,4 +1,4 @@
-# Pistols
+> # Pistols
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
 
 ![Revolver](https://github.com/user-attachments/assets/6b90943b-0ae3-4749-86bc-17915e11a78f)
