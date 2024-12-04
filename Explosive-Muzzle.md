@@ -5,5 +5,5 @@
 - Increased Jamming Chance
 - Increased Projectile Spead
 - Increased Recoil
-- Reduced ADS Speed
+<code style="color : red">- Reduced ADS Speed</code>
 ```
