@@ -1,5 +1,5 @@
 # Table of Contents
-### General
+## General
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki">Home</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Getting-Started">Getting Started</a>
 
@@ -16,11 +16,11 @@
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
 
-### Blocks
+## Blocks
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ores">Ores</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Workstations">Workstations</a>
 
-### Features
+## Features
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Enchantments">Enchantments</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advantages">Advantages</a>
 
