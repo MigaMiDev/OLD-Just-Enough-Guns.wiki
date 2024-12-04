@@ -1,6 +1,6 @@
 ### Obtaining
 
-The Blueprint can be obtained via fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>
+The Blueprint can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>
 
 
 ### Crafting Materials
