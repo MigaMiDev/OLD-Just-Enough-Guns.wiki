@@ -1,0 +1,27 @@
+# Scopes
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holographic-Sight">Holographic Sight</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Telescopic-Sight">Telescopic Sight</a>
+
+# Barrel
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Silencer">Silencer</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Explosive-Muzzle">Explosive Muzzle</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Trumpet">Trumpet</a>
+
+# Stock
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Makeshift-Stock">Makeshift Stock</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Light-Stock">Light Stock</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Tactical-Stock">Tactical Stock</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Weighted-Stock">Weighted-Stock</a>
+
+# Underbarrel
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Light-Grip">Light Grip</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Vertical-Grip">Vertical Grip</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Angled-Grip">Angled-Grip</a>
+
+# Magazine
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Extended-Mag">Extended Mag</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Drum-Mag">Drum-Mag</a>
+
+# Sidebarrel
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flashlight">Flashlight</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Laser-Pointer">Laser Pointer</a>
