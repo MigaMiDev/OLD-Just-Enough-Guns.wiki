@@ -3,6 +3,13 @@
 Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
 
 
+### Crafting Materials
+```
+8 Gunmetal Ingots
+8 Wooden Planks
+30 Scrap
+```
+
 ### Technical
 ```
 Firemode:          Semi-Auto
