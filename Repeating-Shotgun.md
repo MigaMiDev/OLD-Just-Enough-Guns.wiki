@@ -14,7 +14,7 @@ Damage:            25 Health
 Type:              Shotgun Shell
 Capacity:          8 Rounds
 Advantage:         Very Heavy
-Reload Type:       Singe Shot
+Reload Type:       Handloaded
 ```
 
 ### Available Attachments
@@ -24,5 +24,5 @@ Scope:             Any
 Stock:             None
 Barrel:            Any
 Underbarrel:       Any
-Visual:            Any
+Sidebarrel:        Any
 ```
