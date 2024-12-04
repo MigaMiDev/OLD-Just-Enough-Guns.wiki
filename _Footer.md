@@ -1,1 +1,1 @@
-Found something thats missing? DM me on Discord @cmd.w
+Found something thats missing? DM me on Discord @cmd.w or ask @alanormiga himself
