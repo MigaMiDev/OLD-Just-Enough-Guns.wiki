@@ -1,7 +1,15 @@
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
 
+
+### Crafting Materials
+```
+20 Gunnite Ingots
+10 Gunpowder
+1 Lever
+64 Scrap
+```
 
 ### Technical
 ```
