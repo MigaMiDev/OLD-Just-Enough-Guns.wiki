@@ -14,7 +14,7 @@ Damage:            20 Health
 Type:              Handmade Shell
 Capacity:          1 Round
 Advantage:         None
-Reload Type:       Single Shot
+Reload Type:       Handloaded
 ```
 
 ### Available Attachments
