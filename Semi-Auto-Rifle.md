@@ -19,10 +19,10 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          None
-Scope:             None
+Magazine:          Any
+Scope:             Any
 Stock:             Makeshift Stock
-Barrel:            Silencer
-Underbarrel:       None
-Visual:            None
+Barrel:            Any
+Underbarrel:       Any
+Visual:            Any
 ```
