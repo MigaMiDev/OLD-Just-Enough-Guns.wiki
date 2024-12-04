@@ -1,5 +1,5 @@
 ### Perks
-```
+
 + Explosive Ammo
 + Increased Weapon Damage
 - Increased Jamming Chance
