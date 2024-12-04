@@ -5,5 +5,5 @@
 - Increased Jamming Chance
 - Increased Projectile Spead
 - Increased Recoil
-$${\color{red}-\space Reduced\space ADS\space Speed}$$
+- Reduced ADS Speed
 ```
