@@ -1,1 +1,1 @@
-Testing Purpose
+Found something thats missing? DM me on Discord @cmd.w
