@@ -3,8 +3,8 @@
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki">Home</a>
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Getting-Started">Getting Started</a>
 
-### Items
-* ## <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms">Firearms</a>
+## Items
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms">Firearms</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#pistols">Pistols</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#rifles">Rifles</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#shotguns">Shotguns</a>
