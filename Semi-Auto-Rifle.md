@@ -5,14 +5,14 @@ Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/
 
 ### Technical
 ```
-Firemode:          Automatic
-Damage:            6 Health
+Firemode:          Semi-Auto
+Damage:            6.5 Health
 ```
 
 ### Ammunition
 ```
 Type:              Rifle Ammo
-Capacity:          30 Rounds
+Capacity:          16 Rounds
 Advantage:         None
 Reload Type:       Magazine
 ```
