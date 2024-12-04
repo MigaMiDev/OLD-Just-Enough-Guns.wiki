@@ -11,7 +11,7 @@ Damage:            20 Health
 
 ### Ammunition
 ```
-Type:              Rifle Ammo
+Type:              Shotgun Shell
 Capacity:          6 Rounds
 Advantage:         Heavy
 Reload Type:       Single Shot
