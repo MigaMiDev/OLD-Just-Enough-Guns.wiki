@@ -24,5 +24,5 @@ Scope:             Any
 Stock:             None
 Barrel:            Any
 Underbarrel:       None
-Visual:            Any
+Sidebarrel:        Any
 ```
