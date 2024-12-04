@@ -12,9 +12,18 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#fire-weapons">Fire Weapons</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#sculk-weapons">Sculk Weapons</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#misc-weapons">Misc Weapons</a>
-* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments">Attachments</a>
-* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
-* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
+
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments">Attachments</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#scopes">Scopes</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#barrels">Barrels</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#stocks">Stocks</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#underbarrels">Underbarrels</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#Magazines">Magazines</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#sidebarrels">Sidebarrels</a>
+
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
+
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
 
 ## Blocks
 * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ores">Ores</a>
