@@ -26,5 +26,6 @@ Scope:             None
 Stock:             Makeshift Stock
 Barrel:            Silencer
 Underbarrel:       None
+Visual:            None
 ```
 
