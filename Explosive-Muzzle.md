@@ -5,4 +5,4 @@
 - Increased Jamming Chance
 - Increased Projectile Spead
 - Increased Recoil
-$${\color{red}-\spaceReduced ADS Speed}$$
+$${\color{red}-space\Reduced ADS Speed}$$
