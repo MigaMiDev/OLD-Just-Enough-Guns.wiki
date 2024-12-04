@@ -14,7 +14,7 @@ Damage:            20 Health
 Type:              Shotgun Shell
 Capacity:          6 Rounds
 Advantage:         Heavy
-Reload Type:       Single Shot
+Reload Type:       Handloaded
 ```
 
 ### Available Attachments
@@ -24,5 +24,5 @@ Scope:             Any
 Stock:             Makeshift Stock
 Barrel:            Any
 Underbarrel:       Any
-Visual:            Any
+Sidebarrel:        Any
 ```
