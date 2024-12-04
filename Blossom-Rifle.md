@@ -1,7 +1,16 @@
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
 
+
+### Crafting Materials
+```
+20 Gunnite Ingots
+8 Cherry Saplings
+16 Pink Petals
+75 Scrap
+20 Ectoplasm
+```
 
 ### Technical
 ```
