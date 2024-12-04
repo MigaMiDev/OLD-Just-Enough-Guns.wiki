@@ -4,7 +4,7 @@
 ![Revolver](https://github.com/user-attachments/assets/6b90943b-0ae3-4749-86bc-17915e11a78f)
 
 
-# Rifle
+# Rifles
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Semi-Auto-Rifle">Semi Auto Rifle</a>
 
 ![Semi Auto Rifle](https://github.com/user-attachments/assets/c6720ce5-8af2-4b16-87ae-507631dc0792)
