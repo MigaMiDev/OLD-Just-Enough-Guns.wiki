@@ -1,3 +1,7 @@
+# Currently under Renovation
+Check in Later to see a full Version of the Wiki, as of now there is not much to see here
+
+
 ![Acronym Title](https://imgur.com/MtiIQnH.png)
 <p align="center"><a href="https://discord.gg/3r7NE3Rfwg" rel="nofollow"><img src="https://img.shields.io/discord/1201772859517571132?style=flat-square&logo=discord&logoColor=ffffff&label=Discord&labelColor=4d9be6&color=4d65b4" alr="Discord"></p>
 <p align="center">As a fork from <a href="https://www.curseforge.com/minecraft/mc-mods/mrcrayfishs-gun-mod">MrCrayfish's Gun Mod</a>, Just Enough Guns aims to implement guns to Minecraft in a survival friendly way, while also keeping the gun design aesthetically pleasing and similar to Minecraft's style!</p>
