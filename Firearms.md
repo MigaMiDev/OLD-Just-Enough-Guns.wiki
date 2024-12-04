@@ -75,7 +75,7 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holy-Shotgun">Holy Shotgun</a>
 
 ## Water Weapons
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean Spear">Atlantean Spear</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean-Spear">Atlantean Spear</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Typhoonee">Typhoonee</a>
 
 ## Hell Weapons
@@ -88,3 +88,7 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Soulhunter-MKII">Soulhunter MKII</a>
 
 ![Soulhunter MKII](https://github.com/user-attachments/assets/897aabb4-2b7e-4b12-b61e-76460721e060)
+
+
+## Sculk Weapons
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean Spear">Atlantean Spear</a>
