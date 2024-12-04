@@ -1,8 +1,8 @@
 ### Perks
 ```
-Negative:
-- Reduced ADS Speed
-
 Positive:
 + N/A
+
+Negative:
+- Reduced ADS Speed
 ```
