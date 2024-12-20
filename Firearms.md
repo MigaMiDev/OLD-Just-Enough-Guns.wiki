@@ -7,7 +7,7 @@
 
 
 # SMGs
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Custom-SMG">Custom-SMG</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Custom-SMG">Custom SMG</a>
 
 ![Revolver](https://github.com/user-attachments/assets/6b90943b-0ae3-4749-86bc-17915e11a78f)
 
