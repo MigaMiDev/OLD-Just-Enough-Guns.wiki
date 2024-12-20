@@ -26,6 +26,7 @@
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Grenades">Grenades</a>
 
 
 
