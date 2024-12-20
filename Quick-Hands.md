@@ -1,1 +1,1 @@
-WIP
+Increases the Speed of Reloading Firearms
