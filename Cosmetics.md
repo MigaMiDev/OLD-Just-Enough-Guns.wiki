@@ -1,3 +1,3 @@
 # Paint Jobs
-# Headshot Kill Effect
+# Headshot Kill Effects
 # Kill Medal System
