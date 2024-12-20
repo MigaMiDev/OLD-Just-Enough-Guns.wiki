@@ -1,0 +1,36 @@
+### Obtaining
+
+Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+
+
+### Crafting Materials
+```
+22 Iron Ingots
+1 Redstone Repeater
+30 Scrap
+```
+
+### Technical
+```
+Firemode:          Automatic
+Damage:            2.8 Health
+```
+
+### Ammunition
+```
+Type:              Pistol Ammo
+Capacity:          24 Rounds
+Advantage:         None
+Reload Type:       Magazine
+```
+
+### Available Attachments
+```
+Magazine:          Any
+Scope:             None
+Stock:             Makeshift Stock
+Barrel:            Any
+Underbarrel:       None
+Sidebarrel:        Any
+```
+
