@@ -1,4 +1,4 @@
-Thats what the Mods is all about. Firearms. Here you find a List of all the currently available Firearms, their Stats and their Attachment Compatability.
+> Thats what the Mods is all about. Firearms. Here you find a List of all the currently available Firearms, their Stats and their Attachment Compatability.
 
 # Pistols
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Revolver">Revolver</a>
