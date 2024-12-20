@@ -1,4 +1,4 @@
-Firearms can also be Enchanted. Only 3 Enchantments can be on one Firearm at a Time, so choose wisely.
+> Firearms can also be Enchanted. Only 3 Enchantments can be on one Firearm at a Time, so choose wisely.
 
 # Enchantments
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Lightweight">Lightweight</a>
