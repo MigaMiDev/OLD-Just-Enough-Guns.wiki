@@ -53,4 +53,6 @@
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics">Cosmetics</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics#Paint-Jobs">Paint Jobs</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics#Headshot-Kill-Effects">Headshot Kill Effects</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics#Kill-Medal-System">Kill Medal System</a>
 
