@@ -49,5 +49,8 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Accelerator">Accelerator</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Puncturing">Puncturing</a>
 
-* <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advantages">Advantages</a>
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advantages">Advantages</a>
+
+* ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics">Cosmetics</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Cosmetics#Paint-Jobs">Paint Jobs</a>
 
