@@ -17,11 +17,5 @@ Check in Later to see a full Version of the Wiki, as of now there is not much to
 ![Bestiary Section](https://imgur.com/6dep2M6.png)
 <p align="center">Working on it!</p>
 
-![Feedback Section](https://imgur.com/fjz0nhM.png)
-<p align="center">This mod is on a very early stage! Any feedback is highly encouraged and appreciated!</p>
-
-![Contributions Section](https://imgur.com/5PRAV5b.png)
-<p align="center">Although I am a solo dev, I appreciate contributions in the form of Pull Requests, suggestions & ideas, Bug Reports and models made by the community!</p>
-
 ![Discord Section](https://imgur.com/HpVl2W9.png)
-<p align="center">Join the Discord for every Mod Update and Sneak Peak! You can also join to chit-chat, suggest new features or report any bugs!</p>
+<p align="center">Join the Discord for every Mod Update and Sneak Peak! You can also join to chit-chat, suggest New Features, give Feedback, Contribute to the Mod or Report any bugs!</p>
