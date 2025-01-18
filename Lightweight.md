@@ -1,1 +1,1 @@
-# Reduces the Weight of a Weapon to Increase ADS Speed.
+Reduces the Weight of a Weapon to Increase ADS Speed.
