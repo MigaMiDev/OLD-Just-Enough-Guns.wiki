@@ -39,25 +39,35 @@ Gunmetal Grit can be obtained by recycling Granite, which can later be smelt on 
 ### Gunnite
 In order to get the highest-tiered guns from JEG, you will new Gunnite Ingots, which can be crafted inside the Gunmetal Workbench, under the Miscellaneous tab. Gunnite Ingots are used to make the Gunnite Workbench, which contains the Strongest firearms of JEG.
 
-<p align="center"><img src="https://i.imgur.com/HpYEMOn.png" alr="Gunnite Recipe"></p>
+<p align="center"><img src="https://imgur.com/lB6KIZO.png" alr="Gunnite Recipe"></p>
 
 
 ### Ghost Guns
-JEG features two "Ghost" guns. The Blossom Rifle and The Holy Shotgun! They are Craftable in the Gunnite Workbench.
+JEG features two "Ghost" guns. Which are Craftable in the Gunnite Workbench
 
-<p align="center"><img src="https://imgur.com/ark8AQT" alr="Blossom Rifle"> <img src="https://imgur.com/HsqxqvX" alr="Holy Shotgun"></p>
+<p align="center"><img src="https://imgur.com/ark8AQT.png" alr="Blossom Rifle"> 
 
-Both the Blossom Rifle and Holy Shotgun need a special material called "Ectoplasm". Their Ammo, the "Spectre Rounds" require Ectoplasm aswell.
-There are two key ways to obtain Ectoplasm:
-- 1: Ghouls! Ghouls are a Lighter-Blue Zombie counterpart. They spawn in Vanilla Forest Biomes and Soul Sand Valleys. Upon defeating them they will drop Ectoplasm and Healing Tailsmans. When you throw a healing Tailsman at an entity, it will heal both the Player and Entity.
+_<p align="center">This is the Blossom Rifle.</p>_
 
 
+<p align="center"><img src="https://imgur.com/HsqxqvX.png" alr="Holy Shotgun"></p>
 
-- 2: Boos! Boos are a Lighter-Blue Bee counterpart. They spawn in Vanilla Biomes containing Flowers. You can also turn Bees into Boos using a Soul Treat! To get a Soul Treat you need to Right-Click a Soul Campfire with a Cookie. Then Right-Click a Bee with the Treat to feed it! 
+_<p align="center">This is the Holy Shotgun.</p>_
 
 
+Both of these Guns, as well as their Ammo require a Special Material called "Ectoplasm".
 
-You can kill them to get Ectoplasm, however there is a better way. If you surround a Beehive or Bee Nest in a Crafting table with either Ectoplasm or Soul Treats, you will get either a Boohhive or Boo Nest. Boos work like Bees, put some flowers or crops around the Hive and they will pollinate!
+<p align="center"><img src="https://imgur.com/l5wIteq.png" alr="Ectoplasm"></p>
+
+Ectoplasm can be obtained a couple ways. The two Mobs that play a key role in getting Ectoplasm are the Ghoul and Boo!
+
+Ghouls are a Lighter-Blue Zombie Counterpart that spawn in Vanilla Forest Biomes. Upon death they will drop two unique items. Ectoplasm and the Healing Tailsman. The Healing Tailsman, when thrown at an Entity, will heal the Player and Entity.
+
+<p align="center"><img src="https://imgur.com/vNccBIY.png" alr="Ghoul"></p>
+
+Boos are a Lighter-Blue Zombie Counterpart that spawn in Vanilla Biomes with Flowers. Upon Death they will drop Ectoplasm, however who would want to kill them? They are adorable! The more efficient way of getting Ectoplasm from Boos is via a Boonest or Boohive. They are Crafted by surround either a Beenest or Beehive with either Ectoplasm or Soultreats. Soultreats can also turn Bees into Boos by right-clicking a Bee with a Soultreat. Soultreats are obtained from right-clicking a Soul Campfire with a Cookie!
+
+<p align="center"><img src="https://imgur.com/xseLdNr.png" alr="Boo"></p>
 
 
 
@@ -66,15 +76,16 @@ You can kill them to get Ectoplasm, however there is a better way. If you surrou
 ### Blueprints
 Some Guns require Blueprints. Certain Guns' Blueprints are obtained differently.
 
-- Guns such as the Infantry Rifle, Service Rifle, and Repeating Shotguns' Blueprints can be obtained via Fishing. However, you can also find them as well as the Flare Gun in Mineshafts!
+- Some older Guns, such as the Infantry Rifle, Service Rifle, or Repeating Shotgun have Blueprints. Their Blueprints are obtained via fishing. However, you can obtain the whole gun, in a very damaged state, in Mineshafts! You can also find the Flare Gun in Mineshafts.
 
-- The Fire Guns' Blueprints are obtainable via Piglin Bartering. The SoulHunter MKII's Blueprint is rarer!
+<p align="center"><img src="https://imgur.com/9buZL3E.png" alr="Infantry Rifle"> <img src="https://imgur.com/pJKeDKx.png" alr="Service Rifle"> <img src="https://imgur.com/DaeGhio.png" alr="Repeating Shotgun"></p>
 
-- The Sculk Guns' Blueprints are obtained via defeating the Warden!
+- JEG also features Fire/Nether themed Guns! It currently features the HollenFire MKII and SoulHunter MKII! Their Blueprints are obtained via Piglin Bartering!
 
-- The Rocket Launcher, Explosive Charge, and Explosive Muzzle's Blueprints are obtained via defeating the Wither.
 
-- Some other Guns' Blueprints require you to defeat one of JEG's Various Raids! To start a raid yo will need a Raid Flare. Raid Flares are dropped from Gunner Mobs (Mobs with Guns). Note that it is quite rare to get a Raid Flare!
+
+
+
 
 
 
