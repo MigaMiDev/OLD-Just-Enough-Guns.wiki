@@ -68,13 +68,13 @@ Some Guns require Blueprints. Certain Guns' Blueprints are obtained differently.
 
 - Guns such as the Infantry Rifle, Service Rifle, and Repeating Shotguns' Blueprints can be obtained via Fishing. However, you can also find them as well as the Flare Gun in Mineshafts!
 
-- Guns such as the HollenFire MKII or SoulHunter MKII's Blueprints are obtainable via Piglin Bartering. The SoulHunter MKII's Blueprint is rarer!
+- The Fire Guns' Blueprints are obtainable via Piglin Bartering. The SoulHunter MKII's Blueprint is rarer!
 
-- Guns such as the Sub-Sonic Rifle, Super-Sonic Shotgun, and Hyper-Sonic Cannon's Blueprints are obtained via defeating the Warden!
+- The Sculk Guns' Blueprints are obtained via defeating the Warden!
 
-- Guns such as the Rocket Launcher, Items such as the Explosive Charge, and Attachments such as the Explosive Muzzle are obtained via defeating the Wither!
+- The Rocket Launcher, Explosive Charge, and Explosive Muzzle's Blueprints are obtained via defeating the Wither.
 
-- Other Guns such as the Compound Bow, Light Machine Gun, Grenade Launcher, and Flamethrower's Blueprints are obtainable via defeating one of Just Enough Guns various Raids! To start a raid you need a Raid Flare. Raid Flares are obtained via defeating Gunner Mobs (Mobs that spawn with Guns). Gunner Mobs will start spawning after day 5, however it can be changed via Config (infact via config, you can disable Gunner Mobs spawning entirely!).
+- Some other Guns' Blueprints require you to defeat one of JEG's Various Raids! To start a raid yo will need a Raid Flare. Raid Flares are dropped from Gunner Mobs (Mobs with Guns). Note that it is quite rare to get a Raid Flare!
 
 
 
