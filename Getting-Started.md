@@ -42,8 +42,8 @@ In order to get the highest-tiered guns from JEG, you will new Gunnite Ingots, w
 <p align="center"><img src="https://imgur.com/lB6KIZO.png" alr="Gunnite Recipe"></p>
 
 
-### Ghost Guns
-JEG features two "Ghost" guns. Which are Craftable in the Gunnite Workbench
+### Spectre Guns
+JEG features two Spectre guns. Which are Craftable in the Gunnite Workbench
 
 <p align="center"><img src="https://imgur.com/ark8AQT.png" alr="Blossom Rifle"> 
 
@@ -65,7 +65,7 @@ Ghouls are a Lighter-Blue Zombie Counterpart that spawn in Vanilla Forest Biomes
 
 <p align="center"><img src="https://imgur.com/vNccBIY.png" alr="Ghoul"></p>
 
-Boos are a Lighter-Blue Zombie Counterpart that spawn in Vanilla Biomes with Flowers. Upon Death they will drop Ectoplasm, however who would want to kill them? They are adorable! The more efficient way of getting Ectoplasm from Boos is via a Boonest or Boohive. They are Crafted by surround either a Beenest or Beehive with either Ectoplasm or Soultreats. Soultreats can also turn Bees into Boos by right-clicking a Bee with a Soultreat. Soultreats are obtained from right-clicking a Soul Campfire with a Cookie!
+Boos are a Lighter-Blue Bee Counterpart that spawn in Vanilla Biomes with Flowers. Upon Death they will drop Ectoplasm, however who would want to kill them? They are adorable! The more efficient way of getting Ectoplasm from Boos is via a Boonest or Boohive. They are Crafted by surround either a Beenest or Beehive with either Ectoplasm or Soultreats. Soultreats can also turn Bees into Boos by right-clicking a Bee with a Soultreat. Soultreats are obtained from right-clicking a Soul Campfire with a Cookie!
 
 <p align="center"><img src="https://imgur.com/xseLdNr.png" alr="Boo"></p>
 
