@@ -18,7 +18,7 @@ Check in Later to see a full Version of the Wiki, as of now there is not much to
 <p align="center">Working on it!</p>
 
 ![Addon Documentation Section](https://imgur.com/oidxzrR.png)
-<p align="center">Want to make your own Addon for JEG? <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Getting-Started">here's some documentation</a>!</p>
+<p align="center">Want to make your own Addon for JEG? <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Getting-Started">Here's some documentation</a>!</p>
 
 ![Discord Section](https://imgur.com/HpVl2W9.png)
 <p align="center">Join the Discord for every Mod Update and Sneak Peak! You can also join to chit-chat, suggest New Features, give Feedback, Contribute to the Mod or Report any bugs!</p>
