@@ -5,15 +5,17 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 
 ### Crafting Materials
 ```
-16 Iron Ingots
-16 Wooden Planks
-20 Scrap
+12 Gunnite Ingots
+3 Black Dye
+45 Scrap
+3 Redstone Repeaters
 ```
 
 ### Technical
 ```
-Firemode:          Burst
-Damage:            7 Health
+Firemode:          Burst (3-Rounds)
+Damage:            7 Health (Per-Round)
+Durability:        640
 ```
 
 ### Ammunition
@@ -26,10 +28,10 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          Any
 Scope:             Any
-Stock:             Any
 Barrel:            Any
+Stock:             Any
 Underbarrel:       Any
-Sidebarrel:        Any
+Magazine:          Any
+Special:           Any
 ```
