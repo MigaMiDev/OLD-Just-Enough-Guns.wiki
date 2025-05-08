@@ -15,6 +15,7 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ```
 Firemode:          Semi-Auto
 Damage:            21 Health
+Durability:        384
 ```
 
 ### Ammunition
@@ -27,10 +28,10 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             Any
-Stock:             None
 Barrel:            Any
+Stock:             None
 Underbarrel:       None
-Sidebarrel:        Any
+Magazine:          None
+Special:           Any
 ```
