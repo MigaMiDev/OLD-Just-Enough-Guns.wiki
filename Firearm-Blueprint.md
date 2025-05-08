@@ -15,3 +15,10 @@ Can be crafted at the <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wik
 4 Paper
 10 Lapis Lazuli
 ```
+
+### Commands
+Using commands, it is possible to obtain a Firearm Blueprint of any item in Minecraft, however, only ones of JEG guns work in the Schematic Station.
+The below shows an example of how a Firearm Blueprint of any JEG gun can be obtained with commands (replace the value after "Path:" with the gun's respective id):
+```
+/give @p jeg:firearm_blueprint{Path:combat_rifle, Namespace:jeg}
+```
