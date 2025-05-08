@@ -5,7 +5,8 @@ This weapon no longer needs ammo to reload
 
 ### Obtaining
 ```
-Killing the Ender Dragon will enchant the JEG weapon held in the player's main hand. Does not just apply to one player.
+Killing the Ender Dragon will enchant the JEG weapon held in the player's main hand.
+Does not just apply to one player.
 ```
 
 ### Technical
