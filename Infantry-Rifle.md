@@ -1,13 +1,15 @@
 ### Obtaining
 
-The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>
+The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>.
+
+Can also be obtained from mineshaft minecart chests.
 
 
 ### Crafting Materials
 ```
 16 Iron Ingots
 16 Gunmetal Ingots
-32 Wooden Planks
+32 Wooden Planks (Any variant)
 1 Lever
 18 Scrap
 ```
@@ -16,6 +18,7 @@ The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blue
 ```
 Firemode:          Semi-Auto
 Damage:            10.5 Health
+Durability:        512
 ```
 
 ### Ammunition
@@ -28,10 +31,10 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          Any
 Scope:             Any
-Stock:             None
 Barrel:            Any
+Stock:             None
 Underbarrel:       None
-Sidebarrel:        Any
+Magazine:          Any
+Special:           Any
 ```
