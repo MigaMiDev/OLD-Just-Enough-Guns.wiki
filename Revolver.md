@@ -29,11 +29,11 @@ Reload Type:       Handloaded
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             None
-Stock:             Makeshift Stock
 Barrel:            Any
+Stock:             Makeshift Stock
 Underbarrel:       None
-Sidebarrel:        None
+Magazine:          None
+Special:           None
 ```
 
