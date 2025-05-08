@@ -1,12 +1,13 @@
 ### Obtaining
 
-Can be obtained via mineshaft chests.
+Can be obtained via mineshaft minecart chests.
 
 
 ### Technical
 ```
 Firemode:          Semi-Auto
-Damage:            5 Health
+Damage:            5 Health + 5 ticks of 1 fire damage
+Durability:        32
 ```
 
 ### Ammunition
