@@ -14,6 +14,7 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ```
 Firemode:          Semi-Auto
 Damage:            20 Health
+Durability:        128
 ```
 
 ### Ammunition
