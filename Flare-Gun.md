@@ -1,7 +1,6 @@
 ### Obtaining
 
-Can be obtained via mineshaft chests or fishing.
-Fishing gives the player the blueprint, which is then used in the Blueprint Workbench.
+Can be obtained via mineshaft chests or fishing. Fishing gives the player the blueprint, which is then used in the Blueprint Workbench.
 
 
 ### Technical
