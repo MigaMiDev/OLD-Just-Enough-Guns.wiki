@@ -1,1 +1,1 @@
-Increases the Speed of Reloading Firearms
+Increases the speed of reloading weapons
