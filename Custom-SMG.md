@@ -27,11 +27,11 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          Any
 Scope:             None
-Stock:             Makeshift Stock
 Barrel:            Any
+Stock:             Makeshift Stock
 Underbarrel:       None
-Sidebarrel:        Any
+Magazine:          Any
+Special:           Any
 ```
 
