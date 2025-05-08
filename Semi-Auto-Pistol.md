@@ -1,4 +1,4 @@
-pls insert image
+![Semi Auto Pistol]()
 
 ### Obtaining
 
