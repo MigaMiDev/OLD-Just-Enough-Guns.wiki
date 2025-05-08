@@ -6,7 +6,7 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ### Crafting Materials
 ```
 16 Gunnite Ingots
-8 Sandstone
+8 Sandstone (Can use any full-block variant)
 60 Scrap
 ```
 
@@ -14,6 +14,7 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ```
 Firemode:          Automatic
 Damage:            8 Health
+Durability:        640
 ```
 
 ### Ammunition
@@ -26,10 +27,10 @@ Reload Type:       Magazine
 
 ### Available Attachments
 ```
-Magazine:          Any
 Scope:             Any
-Stock:             Any
 Barrel:            Any
+Stock:             Any
 Underbarrel:       Any
-Sidebarrel:        Any
+Magazine:          Any
+Special:           Any
 ```
