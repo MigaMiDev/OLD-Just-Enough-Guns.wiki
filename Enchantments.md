@@ -1,4 +1,8 @@
-> Firearms can also be Enchanted. Only 3 JEG-specific enchantments can be on one firearm at a time, so choose wisely.
+> Firearms can be enchanted to make them even more powerful.
+>
+> Only 3 JEG-specific enchantments can be on one firearm at a time, so choose wisely.
+>
+> Unbreaking and Mending can also be put on any weapon.
 
 # Enchantments
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Quick-Hands">Quick Hands</a>
