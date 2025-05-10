@@ -15,7 +15,7 @@ Check in Later to see a full Version of the Wiki, as of now there is not much to
 <p align="center">It can be quite confusing to start on JEG, but it's easier than you'd think! The guide to get started is <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Getting-Started">here</a>.</p>
 
 ![Bestiary Section](https://imgur.com/6dep2M6.png)
-<p align="center">Working on it!</p>
+<p align="center">Working on it! <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Bestiary">Bestiary</a></p>
 
 ![Addon Documentation Section](https://imgur.com/oidxzrR.png)
 <p align="center">Want to make your own Addon for JEG? <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Addon-Documentation">Here's some documentation</a>!</p>
