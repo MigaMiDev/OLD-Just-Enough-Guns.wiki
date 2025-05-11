@@ -88,9 +88,17 @@
 ![Repeating Shotgun](https://github.com/user-attachments/assets/98b5f935-93e6-480b-b7da-c9c24be319c8)
 
 
+# Raid Weapons
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Grenade-Launcher">Grenade Launcher</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Compound-Bow">Compound Bow</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Light-Machine-Gun">Light Machine Gun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flamethrower">Flamethrower</a>
+
+
 # Spectre Weapons
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blossom-Rifle">Blossom Rifle</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holy-Shotgun">Holy Shotgun</a>
+
 
 ## Water Weapons
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Atlantean-Spear">Atlantean Spear</a>
@@ -114,5 +122,6 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Hyper-Sonic-Cannon">Hyper-Sonic Cannon</a>
 
 ## Misc Weapons
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare-Gun">Flare Gun</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket-Launcher">Rocket Launcher</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare-Gun">Flare Gun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Finger-Gun">Finger Gun</a>
