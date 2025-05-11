@@ -1,7 +1,10 @@
 > Without them, any Firearm looks a bit naked. All the available Attachments and their Advantages and Disadvantages can be found here.
 
 # Scopes
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Reflex-Sight">Reflex Sight</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Monocle-Sight">Monocle Sight</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Holographic-Sight">Holographic Sight</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Combat-Scope">Combat Scope</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Telescopic-Sight">Telescopic Sight</a>
 
 # Barrels
