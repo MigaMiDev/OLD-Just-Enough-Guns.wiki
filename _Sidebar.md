@@ -10,6 +10,7 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#smgs">SMGs</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#rifles">Rifles</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#shotguns">Shotguns</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#raid-weapons">Raid Weapons</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#spectre-weapons">Spectre Weapons</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#fire-weapons">Fire Weapons</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearms#sculk-weapons">Sculk Weapons</a>
