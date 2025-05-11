@@ -22,16 +22,10 @@
 
 ![Terror Phantom]()
 
-***
-
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/placeholder">placeholder</a>
-
-![placeholder]()
-
 
 # Gunner Mobs
 
-> Gunner mobs can spawn in place of any normal mob spawn. The likelihood of this occurring increases with higher day counts, and is world-specific.
+> Gunner mobs can spawn in place of any normal mob spawn of the same type. The likelihood of this occurring increases with higher day counts, and is world-specific.
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunner-Zombie">Gunner Zombie</a>
 
