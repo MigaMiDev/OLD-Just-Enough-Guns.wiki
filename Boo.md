@@ -2,7 +2,7 @@
 
 ### Description
 
-> Boos are flying neutral mobs that live in [Boo Nests](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Boo-Nest) and [Boohives](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Boohive). Bees pollinate flowers and, when they do, add honey to their home when they return to it. When full, Boo Nests or Boohives can be harvested with shears for [Ectoplasm](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Ectoplasm). If provoked by being attacked or breaking or harvesting their hive or nest without the correct precautions, Boos suicidally attack in a swarm.
+> Boos are flying neutral mobs that live in [Boo Nests](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Boo-Nest) and [Boohives](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Boohive). Boos pollinate flowers and, when they do, add honey to their home when they return to it. When full, Boo Nests or Boohives can be harvested with shears for [Ectoplasm](https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Ectoplasm). If provoked by being attacked or breaking or harvesting their hive or nest without the correct precautions, Boos suicidally attack in a swarm.
 
 ### Spawning
 
