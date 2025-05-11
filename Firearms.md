@@ -11,6 +11,12 @@
 
 ![Semi Auto Pistol]()
 
+***
+
+### <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Combat-Pistol">Combat Pistol</a>
+
+![Combat Pistol]()
+
 
 # SMGs
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Custom-SMG">Custom SMG</a>
