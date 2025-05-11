@@ -27,6 +27,9 @@
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Grenades">Grenades</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Flares">Flares</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Phantom-Support">Phantom-Support</a>
+  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Other">Other</a>
 
 
 
