@@ -31,7 +31,7 @@
 
 # Gunner Mobs
 
-> Gunner mobs can spawn in place of any normal mob spawn. The likelihood of this occurring increases with higher day count, and is world-specific.
+> Gunner mobs can spawn in place of any normal mob spawn. The likelihood of this occurring increases with higher day counts, and is world-specific.
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunner-Zombie">Gunner Zombie</a>
 
