@@ -13,7 +13,7 @@
 Health:       10
 Damage:       2
 Inflicts:     Poison I, 10 seconds
-JEG Tags:     Ghost (Immune to JEG gun projectiles)
+JEG Tags:     Ghost (Cannot be damaged by JEG weapons)
 
 Does not lose stinger on attack
 ```
