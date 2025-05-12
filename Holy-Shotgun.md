@@ -15,6 +15,12 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ```
 Firemode:          Semi-Auto
 Damage:            20 Health
+Firerate:          85 RPM
+Grip:              Two-Handed
+Durability:        384
+
+Pellet Count:      10
+Damage/Pellet:     2
 ```
 
 ### Ammunition
@@ -27,10 +33,10 @@ Reload Type:       Handloaded
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             Any
-Stock:             None
 Barrel:            Any
+Stock:             None
 Underbarrel:       Any
-Sidebarrel:        None
+Magazine:          None
+Special:           None
 ```
