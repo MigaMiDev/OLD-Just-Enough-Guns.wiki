@@ -11,19 +11,22 @@ Can be crafted at the <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wik
 8 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Semi-Auto
-Damage:            5.5 Health
-Durability:        256
+FireMode:      Semi-Automatic
+AmmoType:      Pistol Ammo
+Damage:        5.5
+Advantage:     None
+Capacity:      10
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Pistol Ammo
-Capacity:          10 Rounds
-Advantage:         None
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       600 RPM
+Durability:     256
+Grip:           One-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
