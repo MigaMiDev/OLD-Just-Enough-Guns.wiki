@@ -13,11 +13,11 @@ Can be crafted at the <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wik
 
 ### Basic Info
 ```
-FireMode:      Semi-Automatic
-AmmoType:      Pistol Ammo
+Fire Mode:     Semi-Automatic
+Ammo Type:     Pistol Ammo
 Damage:        5.5
 Advantage:     None
-Capacity:      10
+Max Ammo:      10
 ```
 
 ### Technical
@@ -39,3 +39,5 @@ Magazine:          None
 Special:           Any
 ```
 
+### Gallery
+![placeholder]()
