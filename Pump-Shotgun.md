@@ -19,7 +19,7 @@ Grip:              Two-Handed
 Durability:        384
 
 Pellet Count:      12
-Damage/Pellet:     1.7
+Damage/Pellet:     ~1.7
 ```
 
 ### Ammunition
