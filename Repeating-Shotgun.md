@@ -16,6 +16,12 @@ The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blue
 ```
 Firemode:          Semi-Auto
 Damage:            25 Health
+Firerate:          ~54 RPM
+Grip:              Two-Handed
+Durability:        384
+
+Pellet Count:      12
+Damage/Pellet:     ~2.1
 ```
 
 ### Ammunition
@@ -28,10 +34,10 @@ Reload Type:       Handloaded
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             Any
-Stock:             None
 Barrel:            Any
+Stock:             None
 Underbarrel:       Any
-Sidebarrel:        Any
+Magazine:          None
+Special:           Any
 ```
