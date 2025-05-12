@@ -12,21 +12,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 20 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Semi-Auto
-Damage:            5 Health
-Firerate:          3 (400 RPM)
-Grip:              One-Handed
-Durability:        128
+Fire Mode:     Semi-Automatic
+Ammo Type:     Pistol Ammo
+Damage:        5
+Advantage:     None
+Max Ammo:      8
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Pistol Ammo
-Capacity:          8 Rounds
-Advantage:         None
-Reload Type:       Handloaded
+ReloadType:     Handloaded
+Firerate:       400 RPM
+Durability:     128
+GripType:       One-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -39,3 +40,5 @@ Magazine:          None
 Special:           None
 ```
 
+### Gallery
+![placeholder](placeholder)
