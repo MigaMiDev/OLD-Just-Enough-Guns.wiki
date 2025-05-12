@@ -15,6 +15,8 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ```
 Firemode:          Semi-Auto
 Damage:            21 Health
+Firerate:          28 (42 RPM)
+Grip:              Two-Handed
 Durability:        384
 ```
 
