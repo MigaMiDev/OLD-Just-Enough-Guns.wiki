@@ -2,7 +2,7 @@
 
 ### Obtaining
 
-The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>.
+The <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Firearm-Blueprint">Firearm Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>.
 
 Can also be obtained from mineshaft minecart chests in low-durability conditions. <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Repair-Kit">Repair Kits</a> can be used to repair it's durability.
 
