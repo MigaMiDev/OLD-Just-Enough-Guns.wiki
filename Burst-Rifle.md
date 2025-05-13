@@ -16,7 +16,7 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 ### Basic Info
 ```
 Fire Mode:     Burst
-Ammo Type:     Rifle
+Ammo Type:     Rifle Ammo
 Damage:        7
 Advantage:     Heavy
 Max Ammo:      30
