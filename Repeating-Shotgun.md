@@ -1,3 +1,5 @@
+![Repeating Shotgun]()
+
 ### Obtaining
 
 The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>
@@ -12,24 +14,25 @@ The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blue
 15 Scrap
 ```
 
+### Basic Info
+```
+Fire Mode:     Semi-Automatic
+Ammo Type:     Shotgun Shell
+Damage:        25
+Advantage:     Very Heavy
+Max Ammo:      8
+```
+
 ### Technical
 ```
-Firemode:          Semi-Auto
-Damage:            25 Health
-Firerate:          ~54 RPM
-Grip:              Two-Handed
-Durability:        384
+ReloadType:     Handloaded
+Firerate:       ~54 RPM
+Durability:     384
+Grip:           Two-Handed
+Spread:         ???
 
-Pellet Count:      12
-Damage/Pellet:     ~2.1
-```
-
-### Ammunition
-```
-Type:              Shotgun Shell
-Capacity:          8 Rounds
-Advantage:         Very Heavy
-Reload Type:       Handloaded
+Pellet Count:   12
+Damage/Pellet:  ~2.1
 ```
 
 ### Available Attachments
@@ -41,3 +44,6 @@ Underbarrel:       Any
 Magazine:          None
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
