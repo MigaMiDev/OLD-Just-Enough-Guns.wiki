@@ -1,3 +1,5 @@
+![Custom SMG]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
@@ -10,19 +12,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 30 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Automatic
-Damage:            2.8 Health
-Durability:        312
+Fire Mode:     Automatic
+Ammo Type:     Pistol Ammo
+Damage:        2.8
+Advantage:     None
+Max Ammo:      24
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Pistol Ammo
-Capacity:          24 Rounds
-Advantage:         None
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       600 RPM
+Durability:     312
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -35,3 +40,5 @@ Magazine:          Any
 Special:           Any
 ```
 
+### Gallery
+![placeholder]()
