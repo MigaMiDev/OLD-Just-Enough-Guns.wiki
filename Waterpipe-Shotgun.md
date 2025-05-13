@@ -31,6 +31,7 @@ Spread:         ???
 
 Pellet Count:   18
 Damage/Pellet:  ~1.1
+"shooterPushback": -0.4
 ```
 
 ### Available Attachments
