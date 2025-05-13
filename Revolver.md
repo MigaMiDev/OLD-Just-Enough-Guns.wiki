@@ -26,7 +26,7 @@ Max Ammo:      8
 ReloadType:     Handloaded
 Firerate:       400 RPM
 Durability:     128
-GripType:       One-Handed
+Grip:           One-Handed
 Spread:         ???
 ```
 
