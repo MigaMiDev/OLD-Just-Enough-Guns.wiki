@@ -1,3 +1,5 @@
+![Bolt Action Rifle]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
@@ -11,21 +13,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 64 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Semi-Auto
-Damage:            21 Health
-Firerate:          28 (42 RPM)
-Grip:              Two-Handed
-Durability:        384
+Fire Mode:     Semi-Automatic
+Ammo Type:     Rifle Ammo
+Damage:        21
+Advantage:     Very Heavy
+Max Ammo:      4
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Rifle Ammo
-Capacity:          4 Rounds
-Advantage:         Very Heavy
-Reload Type:       Magazine
+ReloadType:     Handloaded
+Firerate:       ~42 RPM
+Durability:     384
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -37,3 +40,6 @@ Underbarrel:       None
 Magazine:          None
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
