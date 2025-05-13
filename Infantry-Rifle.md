@@ -11,7 +11,7 @@ Can also be obtained from mineshaft minecart chests in low-durability conditions
 ```
 16 Iron Ingots
 16 Gunmetal Ingots
-32 Wooden Planks (Any variant)
+32 Wooden Planks
 1 Lever
 18 Scrap
 ```
