@@ -11,19 +11,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 12 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Semi-Auto
-Damage:            6.5 Health
-Durability:        480
+Fire Mode:     Semi-Automatic
+Ammo Type:     Pistol Ammo
+Damage:        6.5
+Advantage:     Heavy
+Max Ammo:      15
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Pistol Ammo
-Capacity:          15 Rounds
-Advantage:         IDK
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       600 RPM
+Durability:     480
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -36,3 +39,5 @@ Magazine:          None
 Special:           Any
 ```
 
+### Gallery
+![placeholder]()
