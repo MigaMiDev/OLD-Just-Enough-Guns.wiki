@@ -1,3 +1,5 @@
+![Assault Rifle]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a>
@@ -10,19 +12,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 50 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Automatic
-Damage:            6 Health
-Durability:        384
+Fire Mode:     Automatic
+Ammo Type:     Rifle Ammo
+Damage:        6
+Advantage:     None
+Max Ammo:      30
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Rifle Ammo
-Capacity:          30 Rounds
-Advantage:         None
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       400 RPM
+Durability:     384
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -34,3 +39,6 @@ Underbarrel:       Any
 Magazine:          Any
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
