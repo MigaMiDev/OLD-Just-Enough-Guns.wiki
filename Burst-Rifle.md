@@ -1,3 +1,5 @@
+![Burst Rifle]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
@@ -11,19 +13,25 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 3 Redstone Repeaters
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Burst (3-Rounds)
-Damage:            7 Health (Per-Round)
-Durability:        640
+Fire Mode:     Burst
+Ammo Type:     Rifle
+Damage:        7
+Advantage:     Heavy
+Max Ammo:      30
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Rifle Ammo
-Capacity:          30 Rounds
-Advantage:         Heavy
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       600 RPM
+Durability:     640
+Grip:           Two-Handed
+Spread:         ???
+
+Burst Amount:   3 Rounds
+Burst Delay:    6 (?)
 ```
 
 ### Available Attachments
@@ -35,3 +43,6 @@ Underbarrel:       Any
 Magazine:          Any
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
