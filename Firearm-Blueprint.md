@@ -19,7 +19,7 @@ Copied at the Schematic Station, and used at the Blueprint Workbench.
 ```
 
 ### Commands
-Using commands, it is possible to obtain a Firearm Blueprint of any item in Minecraft, however, only ones of JEG guns work in the Schematic Station.
+Using commands, it is possible to obtain a Firearm Blueprint of any item in Minecraft, however, only ones of JEG guns work in the Blueprint Workbench.
 
 The below shows an example of how a Firearm Blueprint of any JEG gun can be obtained with commands (replace the value after "Path:" with the gun's respective id):
 ```
