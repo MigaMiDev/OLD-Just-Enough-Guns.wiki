@@ -1,3 +1,5 @@
+![Waterpipe Shotgun](https://github.com/user-attachments/assets/f0a2ff6b-5835-492a-9143-bfb980691d64)
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
@@ -10,24 +12,25 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 15 Scrap
 ```
 
+### Basic Info
+```
+Fire Mode:     Semi-Automatic
+Ammo Type:     Handmade Shell
+Damage:        20
+Advantage:     None
+Max Ammo:      1
+```
+
 ### Technical
 ```
-Firemode:          Semi-Auto
-Damage:            20 Health
-Firerate:          150 RPM
-Grip:              Two-Handed
-Durability:        128
+ReloadType:     Handloaded
+Firerate:       150 RPM
+Durability:     128
+Grip:           Two-Handed
+Spread:         ???
 
-Pellet Count:      18
-Damage/Pellet:     ~1.1
-```
-
-### Ammunition
-```
-Type:              Handmade Shell
-Capacity:          1 Round
-Advantage:         None
-Reload Type:       Handloaded
+Pellet Count:   18
+Damage/Pellet:  ~1.1
 ```
 
 ### Available Attachments
@@ -39,3 +42,6 @@ Underbarrel:       None
 Magazine:          None
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
