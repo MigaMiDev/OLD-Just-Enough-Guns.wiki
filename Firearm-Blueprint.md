@@ -7,7 +7,9 @@ Can be used to obtain a Firearm's crafting recipe!
 
 ### Obtaining
 
-Can be crafted at the <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a> and <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>, used at the Schematic Station.
+Can be crafted at the <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a> and <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>.
+
+Copied at the Schematic Station, and used at the Blueprint Workbench.
 
 ### Crafting Materials
 ```
