@@ -1,3 +1,5 @@
+![Combat Rifle]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
@@ -10,19 +12,22 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 60 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Automatic
-Damage:            8 Health
-Durability:        640
+Fire Mode:     Automatic
+Ammo Type:     Rifle Ammo
+Damage:        8
+Advantage:     Heavy
+Max Ammo:      30
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Rifle Ammo
-Capacity:          30 Rounds
-Advantage:         Heavy
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       400 RPM
+Durability:     640
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -34,3 +39,6 @@ Underbarrel:       Any
 Magazine:          Any
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
