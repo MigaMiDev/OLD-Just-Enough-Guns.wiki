@@ -7,7 +7,7 @@ The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advanced-Firear
 
 ### Crafting Materials
 ```
-1 Hollenfire MKII
+1 Höllenfire MKII
 10 Blaze Rods
 10 Warped Stems
 8 Gunnite Ingots
