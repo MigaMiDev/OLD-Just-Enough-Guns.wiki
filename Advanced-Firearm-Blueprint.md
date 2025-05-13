@@ -8,7 +8,7 @@ Can't be copied!
 
 ### Obtaining
 
-Dropped when completing a <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Raid">Raid</a> and dropped from trades with Piglins.
+Dropped when completing a <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Raids">Raid</a> and dropped from trades with Piglins.
 
 Used at the Blueprint Workbench.
 
