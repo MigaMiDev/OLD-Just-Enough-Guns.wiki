@@ -1,3 +1,5 @@
+![Firearm Blueprint]()
+
 ### In-game Description
 
 ```
