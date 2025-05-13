@@ -1,3 +1,5 @@
+![Pump Shotgun]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Workbench">Gunmetal Workbench</a>
@@ -10,24 +12,25 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 40 Scrap
 ```
 
+### Basic Info
+```
+Fire Mode:     Semi-Automatic
+Ammo Type:     Shotgun Shell
+Damage:        20
+Advantage:     Heavy
+Max Ammo:      6
+```
+
 ### Technical
 ```
-Firemode:          Semi-Auto
-Damage:            20 Health
-Firerate:          54 RPM
-Grip:              Two-Handed
-Durability:        384
+ReloadType:     Handloaded
+Firerate:       ~54 RPM
+Durability:     384
+Grip:           Two-Handed
+Spread:         ???
 
-Pellet Count:      12
-Damage/Pellet:     ~1.7
-```
-
-### Ammunition
-```
-Type:              Shotgun Shell
-Capacity:          6 Rounds
-Advantage:         Heavy
-Reload Type:       Handloaded
+Pellet Count:   12
+Damage/Pellet:  ~1.7
 ```
 
 ### Available Attachments
@@ -39,3 +42,6 @@ Underbarrel:       Any
 Magazine:          None
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
