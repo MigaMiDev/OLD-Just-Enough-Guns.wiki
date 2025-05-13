@@ -1,3 +1,5 @@
+![Infantry Rifle]()
+
 ### Obtaining
 
 The <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint">Blueprint</a> can be obtained by fishing and then crafted in the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blueprint-Workbench">Blueprint Workbench</a>.
@@ -14,19 +16,22 @@ Can also be obtained from mineshaft minecart chests in low-durability conditions
 18 Scrap
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Semi-Auto
-Damage:            10.5 Health
-Durability:        512
+Fire Mode:     Semi-Automatic
+Ammo Type:     Rifle Ammo
+Damage:        10.5
+Advantage:     Very Heavy
+Max Ammo:      8
 ```
 
-### Ammunition
+### Technical
 ```
-Type:              Rifle Ammo
-Capacity:          8 Rounds
-Advantage:         Very Heavy
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       400 RPM
+Durability:     512
+Grip:           Two-Handed
+Spread:         ???
 ```
 
 ### Available Attachments
@@ -38,3 +43,6 @@ Underbarrel:       None
 Magazine:          Any
 Special:           Any
 ```
+
+### Gallery
+![placeholder]()
