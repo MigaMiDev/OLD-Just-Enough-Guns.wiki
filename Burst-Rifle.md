@@ -31,7 +31,7 @@ Grip:           Two-Handed
 Spread:         ???
 
 Burst Amount:   3 Rounds
-Burst Delay:    6 (?)
+Burst Delay:    6 ticks/burst
 ```
 
 ### Available Attachments
