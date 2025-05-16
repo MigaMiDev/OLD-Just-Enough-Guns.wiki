@@ -71,7 +71,7 @@
 
 ***
 
-### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Double-Shotgun">Double Barrel Shotgun</a>
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Double-Barrel-Shotgun">Double Barrel Shotgun</a>
 
 ![Double Barrel Shotgun](https://github.com/user-attachments/assets/935d68b4-0273-4d2e-bb1d-f94bf6a7cf1b)
 
