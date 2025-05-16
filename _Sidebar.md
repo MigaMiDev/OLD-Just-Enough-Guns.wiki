@@ -25,6 +25,9 @@
   * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Attachments#special">Special</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Ammunition#basic">Basic</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Ammunition#special">Special</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Ammunition#other">Other</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables">Consumables</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Grenades">Grenades</a>
