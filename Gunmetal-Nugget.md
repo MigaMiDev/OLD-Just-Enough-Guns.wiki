@@ -1,0 +1,26 @@
+![Gunmetal Nugget]()
+
+### Description
+```
+The nugget form of Gunmetal Ingot, looks a little like a small bullet/casing
+```
+
+### Obtaining
+
+Can be obtained by:
+* Smelting/Blasting Gunmetal Grit
+* Recycling Copper Ingots
+* Crafting Gunmetal Ingots down into nugget form
+
+### Crafting
+Gunmetal Nuggets are used in recipes to make:
+> Crafting Table:
+  * Gunmetal Ingot
+
+> JEG Workbenches:
+  * Gunmetal Ingot
+
+
+
+
+
