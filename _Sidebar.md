@@ -32,6 +32,8 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Phantom-Support">Phantom-Support</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Other">Other</a>
 
+* ### <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials">Materials</a>
+
 
 
 ## Blocks
