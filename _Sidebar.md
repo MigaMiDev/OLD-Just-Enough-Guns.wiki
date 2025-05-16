@@ -22,7 +22,7 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments#stocks">Stocks</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments#underbarrels">Underbarrels</a>
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments#Magazines">Magazines</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Attachments#sidebarrels">Sidebarrels</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Attachments#special">Special</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ammunition">Ammunition</a>
 
