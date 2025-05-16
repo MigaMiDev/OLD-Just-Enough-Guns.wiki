@@ -1,4 +1,4 @@
-![Bolt Action Rifle]()
+![Bolt Action Rifle](https://github.com/user-attachments/assets/60fc35e0-3747-44f7-b0bc-f85cdd38d125)
 
 ### Obtaining
 
