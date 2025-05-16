@@ -27,6 +27,6 @@
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Extended-Mag">Extended Mag</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Drum-Mag">Drum-Mag</a>
 
-# Sidebarrels
+# Special
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flashlight">Flashlight</a>
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Laser-Pointer">Laser Pointer</a>
