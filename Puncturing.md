@@ -14,6 +14,9 @@ Treasure:          No
 ```
 Max Level:         4
 Curse:             No
+
+Puncturing only gives a chance to proc a critical hit of 1.5x damage
+Puncturing procs on a Compound Bow only deal 1.5x damage
 ```
 
 ### Exclusions
