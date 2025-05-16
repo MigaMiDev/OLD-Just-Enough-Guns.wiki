@@ -1,4 +1,4 @@
-![Infantry Rifle]()
+![Infantry Rifle](https://github.com/user-attachments/assets/4b4f5360-375c-493f-b152-577e3bf52334)
 
 ### Obtaining
 
