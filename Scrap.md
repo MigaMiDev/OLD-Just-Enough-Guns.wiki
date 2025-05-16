@@ -14,7 +14,7 @@ Can be obtained by:
 * Loot chests (?)
 
 ### Crafting
-Scrap is used in recipes for:
+Scrap is used in recipes to make:
 * Crafting Table:
   * Repair Kit
   * Scrap Block
