@@ -45,6 +45,14 @@
 ![Ectoplasm]()
 ***
 
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Firearm-Blueprint">Firearm Blueprint</a>
+![Firearm Blueprint]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advanced-Firearm-Blueprint">Advanced Firearm Blueprint</a>
+![Advanced Firearm Blueprint]()
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repair-Kit">Repair Kit</a>
 ![Repair Kit]()
 
