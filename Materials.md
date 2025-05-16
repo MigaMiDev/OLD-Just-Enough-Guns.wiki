@@ -1,0 +1,50 @@
+> List of all materials found in JEG
+
+# Materials
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap">Scrap</a>
+![Scrap]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Tech-Trash">Tech Trash</a>
+![Tech Trash]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Circuit-Board">Circuit Board</a>
+![Circuit Board]()
+
+
+# Metals
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Grit">Gunmetal Grit</a>
+![Gunmetal Grit]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Nugget">Gunmetal Nugget</a>
+![Gunmetal Nugget]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Ingot">Gunmetal Ingot</a>
+![Gunmetal Ingot]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Ingot">Gunnite Ingot</a>
+![Gunnite Ingot]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Raw-Brimstone">Raw Brimstone</a>
+![Raw Brimstone]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Brimstone-Crystal">Brimstone Crystal</a>
+![Brimstone Crystal]()
+
+
+# Other
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ectoplasm">Ectoplasm</a>
+![Ectoplasm]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repair-Kit">Repair Kit</a>
+![Repair Kit]()
+
