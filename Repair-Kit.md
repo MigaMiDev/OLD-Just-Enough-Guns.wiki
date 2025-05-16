@@ -16,6 +16,5 @@ Can also be crafted in a Crafting Table (Shapeless Recipe).
 ```
 
 ### Usage
-```
+
 Repair Kits can be used in an anvil to repair 25% of a weapon's durability, each. Four repair kits will fully repair a damaged weapon.
-```
