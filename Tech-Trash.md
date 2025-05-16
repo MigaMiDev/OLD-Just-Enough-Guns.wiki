@@ -14,7 +14,7 @@ Can be obtained by:
 * Loot chests (?)
 
 ### Crafting
-Scrap is used in recipes to make:
+Tech Trash is used in recipes to make:
 
 > JEG Workstations:
   * Explosive Charge
