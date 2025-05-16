@@ -1,1 +1,1 @@
-Placeholder
+![Blueprint Workbench](https://github.com/user-attachments/assets/3e839263-a817-4e17-803d-d4b4ad8421ea)
