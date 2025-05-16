@@ -33,6 +33,9 @@
   * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Consumables#Other">Other</a>
 
 * ### <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials">Materials</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#basic">Basic</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#metals">Metals</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#other">Other</a>
 
 
 
