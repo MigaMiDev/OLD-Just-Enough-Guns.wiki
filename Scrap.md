@@ -1,4 +1,4 @@
-![Scrap](https://imgur.com/a/scrap-NF63rNF.png)
+![Scrap]()
 
 ### In-game Description
 ```
