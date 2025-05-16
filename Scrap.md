@@ -19,7 +19,7 @@ Scrap is used in recipes for:
   * Repair Kit
   * Scrap Block
 
-* JEG Workstations:
+* JEG Workbenches:
   * Almost every crafted JEG weapon
     - Exceptions:
       - (?)
