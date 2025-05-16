@@ -12,6 +12,11 @@ Can be obtained by:
 * Crafting down a Gunmetal Block into Ingot form
 * Recycling Infantry Rifles
 
+### Crafting Materials
+```
+9 Gunmetal Nuggets
+```
+
 ### Crafting
 Gunmetal Ingots are used in recipes to make:
 > Crafting Table:
