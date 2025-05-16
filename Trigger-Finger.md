@@ -20,4 +20,6 @@ Curse:             No
 ```
 Over Capacity
 Lightweight
+
+Cannot be applied to any Automatic weapon
 ```
