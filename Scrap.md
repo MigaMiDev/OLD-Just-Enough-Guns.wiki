@@ -15,11 +15,11 @@ Can be obtained by:
 
 ### Crafting
 Scrap is used in recipes to make:
-* Crafting Table:
+> Crafting Table:
   * Repair Kit
   * Scrap Block
 
-* JEG Workbenches:
+> JEG Workbenches:
   * Almost every crafted JEG weapon
     - Exceptions:
       - (?)
