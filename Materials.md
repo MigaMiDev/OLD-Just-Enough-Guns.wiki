@@ -1,6 +1,6 @@
 > List of all materials found in JEG
 
-# Scrapping
+# Basic
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap">Scrap</a>
 ![Scrap]()
 ***
