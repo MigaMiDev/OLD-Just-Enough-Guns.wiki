@@ -1,4 +1,4 @@
-![[Compound Bow]]()
+![Compound Bow]()
 
 ### Obtaining
 
