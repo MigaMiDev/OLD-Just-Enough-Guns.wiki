@@ -12,6 +12,11 @@ Can be obtained by:
 * Recycling Copper Ingots
 * Crafting Gunmetal Ingots down into nugget form
 
+### Crafting Materials
+```
+1 Gunmetal Ingot
+```
+
 ### Crafting
 Gunmetal Nuggets are used in recipes to make:
 > Crafting Table:
