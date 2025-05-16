@@ -2,7 +2,7 @@
 
 # Basic
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap">Scrap</a>
-![Scrap](https://imgur.com/a/NF63rNF.png)
+![Scrap]()
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Tech-Trash">Tech Trash</a>
