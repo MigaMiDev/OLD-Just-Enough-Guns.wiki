@@ -1,4 +1,4 @@
-![Repeating Shotgun]()
+![Repeating Shotgun](https://github.com/user-attachments/assets/98b5f935-93e6-480b-b7da-c9c24be319c8)
 
 ### Obtaining
 
