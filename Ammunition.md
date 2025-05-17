@@ -1,6 +1,7 @@
 > List of all ammo types used in JEG
 
 # Basic
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rifle-Ammo">Rifle Ammo</a>
 ![Rifle Ammo]()
 ***
@@ -33,5 +34,31 @@
 ![Grenade]()
 ***
 
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Water-Bomb">Water Bomb</a>
+![Water Bomb]()
+***
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare">Flare</a>
 ![Flare]()
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket">Rocket</a>
+![Rocket]()
+***
+
+
+# Non-Mod Items
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Echo-Shard">Echo Shard</a>
+![Echo Shard]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Sculk-Catalyst">Sculk Catalyst</a>
+![Sculk Catalyst]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Water-Bucket">Water Bucket</a>
+![Water Bucket]()
+***
+
+### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Lava-Bucket">Lava Bucket</a>
+![Lava Bucket]()
