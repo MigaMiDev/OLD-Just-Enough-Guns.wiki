@@ -47,7 +47,8 @@
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Ores">Ores</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Workstations">Workstations</a>
-
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Workstations#workbenches">Workbenches</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Workstations#other-stations">Other Stations</a>
 
 
 ## Features
