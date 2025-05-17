@@ -40,6 +40,7 @@
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare">Flare</a>
 ![Flare]()
+***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket">Rocket</a>
 ![Rocket]()
