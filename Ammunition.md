@@ -43,7 +43,6 @@
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket">Rocket</a>
 ![Rocket]()
-***
 
 
 # Non-Mod Items
