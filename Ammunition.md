@@ -1,4 +1,4 @@
-> List of all ammo types found in JEG
+> List of all ammo types used in JEG
 
 # Basic
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rifle-Ammo">Rifle Ammo</a>
