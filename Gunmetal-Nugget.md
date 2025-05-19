@@ -1,4 +1,4 @@
-![Gunmetal Nugget]()
+![Gunmetal Nugget](https://github.com/user-attachments/assets/33da0929-d018-485e-a32b-89705e102f44)
 
 ### Description
 ```
