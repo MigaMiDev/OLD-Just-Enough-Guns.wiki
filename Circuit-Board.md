@@ -1,4 +1,4 @@
-![Circuit Board]()
+![Circuit Board](https://github.com/user-attachments/assets/843b7c32-8334-4958-b0ea-23c750b0ef52)
 
 ### Description
 ```
