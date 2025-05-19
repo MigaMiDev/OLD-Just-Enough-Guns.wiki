@@ -49,16 +49,16 @@
 # Non-Mod Items
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Echo-Shard">Echo Shard</a>
-![Echo Shard]()
+![Echo Shard](https://github.com/user-attachments/assets/64494de1-27ee-4448-8c1a-7b885e21a825)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Sculk-Catalyst">Sculk Catalyst</a>
-![Sculk Catalyst]()
+![Sculk Catalyst](https://github.com/user-attachments/assets/e01dabfc-4eca-45a1-a75c-0a6ef5112840)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Water-Bucket">Water Bucket</a>
-![Water Bucket]()
+![Water Bucket](https://github.com/user-attachments/assets/62e2abf3-93bd-457c-8954-e1d4730d76dc)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Lava-Bucket">Lava Bucket</a>
-![Lava Bucket]()
+![Lava Bucket](https://github.com/user-attachments/assets/7c6b8c32-6a20-49d1-b244-1107a80c1beb)
