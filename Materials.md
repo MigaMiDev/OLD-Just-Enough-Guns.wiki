@@ -1,6 +1,8 @@
 > List of all materials found in JEG
 
+
 # Basic
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap">Scrap</a>
 ![Scrap](https://github.com/user-attachments/assets/81e826af-db5e-4f97-b039-b33ee3850451)
 ***
@@ -11,7 +13,6 @@
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Circuit-Board">Circuit Board</a>
 ![Circuit Board](https://github.com/user-attachments/assets/843b7c32-8334-4958-b0ea-23c750b0ef52)
-
 
 
 # Metals
@@ -26,7 +27,6 @@
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Ingot">Gunmetal Ingot</a>
 ![Gunmetal Ingot](https://github.com/user-attachments/assets/91038d14-3182-4ab7-b598-973e28e0787c)
-
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Ingot">Gunnite Ingot</a>
@@ -57,4 +57,3 @@
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Repair-Kit">Repair Kit</a>
 ![Repair Kit](https://github.com/user-attachments/assets/04a55d6a-db19-4ecf-9730-4ba44f4c6b90)
-
