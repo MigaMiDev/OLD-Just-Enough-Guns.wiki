@@ -3,62 +3,63 @@
 # Basic
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rifle-Ammo">Rifle Ammo</a>
-![Rifle Ammo](https://github.com/user-attachments/assets/052e6736-00ba-4295-9a60-0db208d9c21e)
+![rifle_ammo](https://github.com/user-attachments/assets/f5377d3b-a34f-4fc8-8799-ade896b9408f)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Pistol-Ammo">Pistol Ammo</a>
-![Pistol Ammo](https://github.com/user-attachments/assets/85229ea1-a144-4bc0-b00d-ae3ad79910c2)
+![pistol_ammo](https://github.com/user-attachments/assets/7c73656f-9f40-4540-96e4-f5abfe2d3386)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Handmade-Shell">Handmade Shell</a>
-![Handmade Shell](https://github.com/user-attachments/assets/fe5be8c9-1bed-43c5-b7fc-40093405e1d2)
+![handmade_shell](https://github.com/user-attachments/assets/c91e37c7-3a52-4343-a5a5-179590c3613c)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Shotgun-Shell">Shotgun Shell</a>
-![Shotgun Shell](https://github.com/user-attachments/assets/12fb098c-6f3b-4fba-81be-24282340757a)
+![shotgun_shell](https://github.com/user-attachments/assets/6c00c3a7-dcaa-4267-841a-1aa9034335c5)
 
 
 # Special
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Spectre-Round">Spectre Round</a>
-![Spectre Round](https://github.com/user-attachments/assets/c092f7a4-a68e-42ad-908e-486dbe0cbcff)
+![spectre_round](https://github.com/user-attachments/assets/b4f4aefd-4c7c-4d95-a4b4-7eb5c2c5d564)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Blaze-Round">Blaze Round</a>
-![Blaze Round](https://github.com/user-attachments/assets/1d43bf52-0125-4795-bde1-9c83eb46346f)
+![blaze_round](https://github.com/user-attachments/assets/12bb36c8-e336-4db1-a9f7-d4af787af769)
 
 
 # Other
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Grenade">Grenade</a>
-![Grenade](https://github.com/user-attachments/assets/397162f5-b764-4159-bc1c-20bf83d6bed3)
+![grenade](https://github.com/user-attachments/assets/c843b54e-dab7-4d74-b8bf-8b986748b279)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Water-Bomb">Water Bomb</a>
-![Water Bomb](https://github.com/user-attachments/assets/2bec6741-633f-4375-b199-4803e5bca080)
+![water_bomb](https://github.com/user-attachments/assets/f121332b-7dd4-45ad-a958-8727ac09e296)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Flare">Flare</a>
-![Flare](https://github.com/user-attachments/assets/2d5ad66f-e06e-4419-9feb-7a86856789f9)
+![flare](https://github.com/user-attachments/assets/69ca7339-7ce2-4a72-be6a-15aa6ca024f8)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Rocket">Rocket</a>
-![Rocket](https://github.com/user-attachments/assets/4089d06d-97fa-4fba-8dbe-a56d0d796652)
+![rocket](https://github.com/user-attachments/assets/00602592-30f2-4d7b-80f2-67828ba55232)
 
 
 # Non-Mod Items
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Echo-Shard">Echo Shard</a>
-![Echo Shard](https://github.com/user-attachments/assets/64494de1-27ee-4448-8c1a-7b885e21a825)
+![echo_shard](https://github.com/user-attachments/assets/afa4aef5-ff2a-4422-b417-302929d5bf8f)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Sculk-Catalyst">Sculk Catalyst</a>
-![Sculk Catalyst](https://github.com/user-attachments/assets/e01dabfc-4eca-45a1-a75c-0a6ef5112840)
+![sculk_catalyst](https://github.com/user-attachments/assets/f411b0be-16df-47df-88ba-4278e759a710)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Water-Bucket">Water Bucket</a>
-![Water Bucket](https://github.com/user-attachments/assets/62e2abf3-93bd-457c-8954-e1d4730d76dc)
+![water_bucket](https://github.com/user-attachments/assets/7c0c8b7a-12fa-4fc1-98dd-0f025b648aaa)
 ***
 
+
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Lava-Bucket">Lava Bucket</a>
-![Lava Bucket](https://github.com/user-attachments/assets/7c6b8c32-6a20-49d1-b244-1107a80c1beb)
+![lava_bucket](https://github.com/user-attachments/assets/c7941827-e870-42cf-8be4-db90f6b7f0e1)
