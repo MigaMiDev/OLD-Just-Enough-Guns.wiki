@@ -1,4 +1,4 @@
-![Scrap](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/scrap.png?raw=true)
+![Scrap](https://github.com/user-attachments/assets/81e826af-db5e-4f97-b039-b33ee3850451)
 
 ### In-game Description
 ```
