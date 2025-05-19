@@ -15,7 +15,7 @@
 ![circuit_board](https://github.com/user-attachments/assets/3c5d138d-cfa2-4e41-b953-a85ff3daae37)
 
 
-# Metals
+# Minerals
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Grit">Gunmetal Grit</a>
 ![gunmetal_grit](https://github.com/user-attachments/assets/1333d62e-c7b6-4dae-bc38-3cbb6f9a638c)
