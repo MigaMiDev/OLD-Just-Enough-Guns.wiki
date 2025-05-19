@@ -1,4 +1,4 @@
-![Gunmetal Grit]()
+![Gunmetal Grit](https://github.com/user-attachments/assets/04334b59-d0f5-45a7-9e9a-bc564f235c61)
 
 ### In-game Description
 ```
