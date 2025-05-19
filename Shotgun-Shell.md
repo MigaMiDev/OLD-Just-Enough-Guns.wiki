@@ -1,4 +1,4 @@
-![Shotgun Shell]()
+![Shotgun Shell](https://github.com/user-attachments/assets/12fb098c-6f3b-4fba-81be-24282340757a)
 
 ### Description
 ```
