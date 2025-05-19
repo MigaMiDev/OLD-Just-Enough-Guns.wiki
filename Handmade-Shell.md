@@ -1,4 +1,4 @@
-![Handmade Shell]()
+![Handmade Shell](https://github.com/user-attachments/assets/fe5be8c9-1bed-43c5-b7fc-40093405e1d2)
 
 ### Description
 ```
