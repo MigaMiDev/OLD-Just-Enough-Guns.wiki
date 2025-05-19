@@ -1,4 +1,4 @@
-![Advanced Firearm Blueprint]()
+![Advanced Firearm Blueprint](https://github.com/user-attachments/assets/aa5e9d1b-7423-4c01-be93-252afbafbbb4)
 
 ### In-game Description
 
