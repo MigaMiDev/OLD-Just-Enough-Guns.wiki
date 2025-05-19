@@ -1,4 +1,4 @@
-![Gunmetal Ingot]()
+![Gunmetal Ingot](https://github.com/user-attachments/assets/91038d14-3182-4ab7-b598-973e28e0787c)
 
 ### In-game Description
 ```
