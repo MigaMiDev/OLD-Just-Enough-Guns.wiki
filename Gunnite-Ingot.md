@@ -1,4 +1,4 @@
-![Gunnite Ingot]()
+![Gunnite Ingot](https://github.com/user-attachments/assets/f3a96f23-c516-4af0-ac7e-b31cdd88dc1f)
 
 ### In-game Description
 ```
