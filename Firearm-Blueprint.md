@@ -1,4 +1,4 @@
-![Firearm Blueprint]()
+![Firearm Blueprint](https://github.com/user-attachments/assets/a41f52d0-85ad-4116-9f9c-cd8d18551381)
 
 ### In-game Description
 
