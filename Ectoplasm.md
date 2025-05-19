@@ -1,4 +1,4 @@
-![Ectoplasm]()
+![Ectoplasm](https://github.com/user-attachments/assets/bb5e261b-cc60-476c-97f6-9e7c2b65fda4)
 
 ### In-game Description
 ```
