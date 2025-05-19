@@ -6,7 +6,7 @@
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Tech-Trash">Tech Trash</a>
-![Tech Trash]()
+![Tech Trash](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/tech_trash.png?raw=true)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Circuit-Board">Circuit Board</a>
