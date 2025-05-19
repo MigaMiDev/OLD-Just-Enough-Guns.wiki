@@ -10,13 +10,13 @@
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Circuit-Board">Circuit Board</a>
-![Circuit Board]()
+![Circuit Board](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/circuit_board.png?raw=true)
 
 
 # Metals
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Grit">Gunmetal Grit</a>
-![Gunmetal Grit]()
+![Gunmetal Grit](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/gunmetal_grit.png?raw=true)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Nugget">Gunmetal Nugget</a>
