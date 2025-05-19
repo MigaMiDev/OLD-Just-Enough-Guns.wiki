@@ -1,4 +1,4 @@
-![Brimstone Crystal]()
+![Brimstone Crystal](https://github.com/user-attachments/assets/afd0aa71-5f13-416a-bd50-8d7f71b3c594)
 
 ### In-game Description
 ```
