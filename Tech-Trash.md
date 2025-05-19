@@ -1,4 +1,4 @@
-![Tech Trash]()
+![Tech Trash](https://github.com/user-attachments/assets/3ba5b9df-2512-4926-9dd9-7bf0c4379bba)
 
 ### In-game Description
 ```
