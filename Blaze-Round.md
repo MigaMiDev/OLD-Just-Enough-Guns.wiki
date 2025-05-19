@@ -1,4 +1,4 @@
-![Blaze Round]()
+![Blaze Round](https://github.com/user-attachments/assets/1d43bf52-0125-4795-bde1-9c83eb46346f)
 
 ### In-game Description
 ```
