@@ -1,4 +1,4 @@
-![Rifle Ammo]()
+![Rifle Ammo](https://github.com/user-attachments/assets/052e6736-00ba-4295-9a60-0db208d9c21e)
 
 ### Description
 ```
