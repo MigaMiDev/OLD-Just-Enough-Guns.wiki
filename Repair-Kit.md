@@ -1,3 +1,5 @@
+![Repair Kit](https://github.com/user-attachments/assets/04a55d6a-db19-4ecf-9730-4ba44f4c6b90)
+
 ### In-game Description
 
 ```
