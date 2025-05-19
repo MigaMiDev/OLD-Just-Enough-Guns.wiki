@@ -1,4 +1,4 @@
-![Pistol Ammo]()
+![Pistol Ammo](https://github.com/user-attachments/assets/85229ea1-a144-4bc0-b00d-ae3ad79910c2)
 
 ### Description
 ```
