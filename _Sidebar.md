@@ -38,7 +38,7 @@
 
 * ### <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials">Materials</a>
   * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#basic">Basic</a>
-  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#metals">Metals</a>
+  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#minerals">Minerals</a>
   * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Materials#other">Other</a>
 
 
