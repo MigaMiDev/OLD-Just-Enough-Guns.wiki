@@ -2,21 +2,21 @@
 
 # Basic
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap">Scrap</a>
-![Scrap](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/scrap.png?raw=true)
+![Scrap](https://github.com/user-attachments/assets/81e826af-db5e-4f97-b039-b33ee3850451)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Tech-Trash">Tech Trash</a>
-![Tech Trash](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/tech_trash.png?raw=true)
+![Tech Trash](https://github.com/user-attachments/assets/3ba5b9df-2512-4926-9dd9-7bf0c4379bba)
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Circuit-Board">Circuit Board</a>
-![Circuit Board](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/circuit_board.png?raw=true)
+![Circuit Board]()
 
 
 # Metals
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Grit">Gunmetal Grit</a>
-![Gunmetal Grit](https://github.com/McMinecraftMan/JEG-Wiki-Assets/blob/main/altered/gunmetal_grit.png?raw=true)
+![Gunmetal Grit]()
 ***
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunmetal-Nugget">Gunmetal Nugget</a>
