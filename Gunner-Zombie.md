@@ -17,7 +17,7 @@ Spawns with the following weapons:
 > Long-guns:
 * Revolver
 
-> Elite-guns
+> Elite-guns:
 * Double Barrel Shotgun
 
 
