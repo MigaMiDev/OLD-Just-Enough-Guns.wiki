@@ -33,5 +33,5 @@ Drops include regular zombie drops, as well as:
 
 * Pistol Ammo
 * Handmade Shell
-* Turtle Shell
+* Turtle Shell (if Elite)
 * Raid Flare (Night of the Undead)
