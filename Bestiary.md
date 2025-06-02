@@ -25,7 +25,10 @@
 
 # Gunner Mobs
 
-> Gunner mobs can spawn in place of any normal mob spawn of the same type. The likelihood of this occurring increases with higher day counts, and is world-specific.
+Gunner mobs have a chance of spawning in place of regular mobs, and that chance increases with the current day count of the world.
+
+They start with a 1% chance of spawning, up to a maximum of 50%, and the chance increases by 1% per day. However, they will only start to appear on the 5th day. The chance for an elite gunner mob to spawn is 30%.
+
 
 ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunner-Zombie">Gunner Zombie</a>
 
