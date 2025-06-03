@@ -54,21 +54,8 @@
 ## Features
 
 * ### <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Raids">Raids<a/>
-  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Night-Of-The-Undead-Raid">Night Of The Undead Raid</a>
-  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/The-Rattlers-Raid">The Rattlers Raid</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Bad-Piggies-Raid">Bad Piggies Raid</a>
-  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Nosy-Business-Raid">Nosy Business Raid</a>
-  * <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Hell-Hogs-Raid">Hell Hogs Raid</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Enchantments">Enchantments</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Lightweight">Lightweight</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Collateral ">Collateral </a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Fire-Starter">Fire Starter</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Quick-Hands">Quick Hands</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Trigger-Finger">Trigger Finger</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Reclaimed">Reclaimed</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Accelerator">Accelerator</a>
-  * <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Puncturing">Puncturing</a>
 
 * ### <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Advantages">Advantages</a>
 
