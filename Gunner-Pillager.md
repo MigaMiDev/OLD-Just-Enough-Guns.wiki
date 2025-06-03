@@ -29,7 +29,7 @@ JEG Tags:     None
 
 ### Drops
 
-* Equipped Gun (Except Repeating Shotgun and Service Rifle?)
+* Equipped Gun
 * Equipped Armor\
 \---
 * Rifle Ammo
