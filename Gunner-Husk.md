@@ -29,7 +29,7 @@ JEG Tags:     Undead, Fire
 
 ### Drops
 
-* Husk drops\
+* Regular Husk drops\
 \---
 * Equipped Gun
 * Equipped Armor\
