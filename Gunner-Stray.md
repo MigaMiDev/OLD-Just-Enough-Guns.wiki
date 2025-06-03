@@ -6,7 +6,7 @@ A stray with a gun in hand
 
 ### Spawning
 
-Can spawn in The Rattlers Raids, a natural gunner mob spawn, or in a gunner patrol.
+Can spawn in <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/The-Rattlers-Raid">The Rattlers Raid</a>, a natural gunner mob spawn, or a gunner patrol.
 
 Spawns with the following weapons:
 
@@ -28,10 +28,15 @@ JEG Tags:     Undead
 
 ### Drops
 
-Drops include regular stray drops (including arrow of slowness), as well as:
-
-* Pistol Ammo
-* Rifle Ammo
+* Arrow
+* Arrow of Slowness
+* Bone\
+\---
 * Equipped Gun
+* Equipped Armor\
+\---
+* Pistol Ammo
+* Rifle Ammo\
+\---
 * Turtle Shell (if Elite)
 * Raid Flare (The Rattlers)
