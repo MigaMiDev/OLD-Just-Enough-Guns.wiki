@@ -6,7 +6,7 @@ A zombie with a gun in hand
 
 ### Spawning
 
-Can spawn in Night of the Undead Raids, a natural gunner mob spawn, or in a gunner patrol.
+Can spawn in Night of the Undead Raids, a natural gunner mob spawn, or a gunner patrol.
 
 Spawns with the following weapons:
 
