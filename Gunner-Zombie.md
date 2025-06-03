@@ -34,8 +34,8 @@ JEG Tags:     Undead
 * Equipped Gun
 * Equipped Armor\
 \---
-* Pistol Ammo
-* Handmade Shell\
+* Handmade Shell
+* Pistol Ammo\
 \---
 * Turtle Shell (if Elite)
 * Raid Flare (Night of the Undead)
