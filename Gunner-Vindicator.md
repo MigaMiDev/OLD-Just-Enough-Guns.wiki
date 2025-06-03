@@ -31,7 +31,7 @@ JEG Tags:     None
 
 * Emerald\
 \---
-* Equipped Gun (Except Repeating Shotgun and Service Rifle?)
+* Equipped Gun
 * Equipped Armor\
 \---
 * Rifle Ammo
