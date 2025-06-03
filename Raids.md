@@ -9,3 +9,5 @@ placeholder
 <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Nosy-Business-Raid">Nosy Business Raid</a>
 
 <a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Hell-Hogs-Raid">Hell Hogs Raid</a>
+
+<a href="https://github.com/MigaMiDev/Just-Enough-Guns/wiki/Lost-Souls-Raid">Lost Souls Raid</a>
