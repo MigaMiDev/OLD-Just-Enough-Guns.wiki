@@ -24,7 +24,7 @@ Spawns with the following weapons:
 ### Technical
 ```
 Health:       20
-JEG Tags:     Undead
+JEG Tags:     Undead, Fire
 ```
 
 ### Drops
