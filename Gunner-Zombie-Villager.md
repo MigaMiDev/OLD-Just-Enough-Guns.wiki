@@ -33,5 +33,6 @@ Drops include regular zombie villager drops, as well as:
 
 * Pistol Ammo
 * Handmade Shell
+* Equipped Gun
 * Turtle Shell (if Elite)
 * Raid Flare (Night of the Undead)
