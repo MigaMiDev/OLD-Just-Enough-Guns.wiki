@@ -31,7 +31,7 @@ JEG Tags:     Undead, Fire
 
 * Husk drops\
 \---
-* Equipped Weapon
+* Equipped Gun
 * Equipped Armor\
 \---
 * Handmade Shell
