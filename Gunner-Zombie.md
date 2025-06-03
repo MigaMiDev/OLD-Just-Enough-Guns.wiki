@@ -31,7 +31,7 @@ JEG Tags:     Undead
 
 * Regular Zombie drops\
 \---
-* Equipped Weapon
+* Equipped Gun
 * Equipped Armor\
 \---
 * Pistol Ammo
