@@ -6,7 +6,7 @@ A vindicator with a gun in hand
 
 ### Spawning
 
-Can spawn in Nosy Business Raids, a natural gunner mob spawn, or in a gunner patrol.
+Can spawn in <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Nosy-Business-Raid">Nosy Business Raid</a>, a natural gunner mob spawn, or a gunner patrol.
 
 Spawns with the following weapons:
 
@@ -29,11 +29,13 @@ JEG Tags:     None
 
 ### Drops
 
-Drops include:
-
-* Emeralds
+* Emerald\
+\---
+* Equipped Gun (Except Repeating Shotgun and Service Rifle?)
+* Equipped Armor\
+\---
 * Rifle Ammo
-* Shotgun Shell
-* Equipped Gun
+* Shotgun Shell\
+\---
 * Turtle Shell (if Elite)
 * Raid Flare (Nosy Business)
