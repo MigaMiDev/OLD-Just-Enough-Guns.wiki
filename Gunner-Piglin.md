@@ -24,14 +24,11 @@ Spawns with the following weapons:
 ### Technical
 ```
 Health:       16
-JEG Tags:     None
+JEG Tags:     Fire
 ```
 
 ### Drops
 
-* Golden Sword
-* Crossbow\
-\---
 * Equipped Gun
 * Equipped Armor\
 \---
