@@ -32,5 +32,6 @@ Drops include regular skeleton drops (except bows), as well as:
 
 * Pistol Ammo
 * Rifle Ammo
+* Equipped Gun
 * Turtle Shell (if Elite)
 * Raid Flare (The Rattlers)
