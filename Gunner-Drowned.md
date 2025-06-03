@@ -1,7 +1,7 @@
 <!-- Not implemented yet? -->
 
 
-
+placeholder
 
 
 ![Gunner Drowned]()
@@ -12,7 +12,20 @@ A drowned with a gun in hand
 
 ### Spawning
 
-Spawn egg
+Can spawn in <a href="">Raid</a>, a natural gunner mob spawn, or a gunner patrol.
+
+Spawns with the following weapons:
+
+> Close-guns:
+* 
+* 
+
+> Long-guns:
+* 
+
+> Elite-guns:
+* 
+
 
 ### Technical
 ```
@@ -22,9 +35,13 @@ JEG Tags:     Undead
 
 ### Drops
 
-Drops include regular drowned drops, as well as:
-
-* 
-* 
-* 
-* 
+* Regular Drowned drops\
+\---
+* Equipped Gun
+* Equipped Armor\
+\---
+* ammo
+* ammo\
+\---
+* Turtle Shell (if Elite)
+* Raid Flare ()
