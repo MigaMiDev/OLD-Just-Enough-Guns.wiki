@@ -6,7 +6,7 @@ A husk with a gun in hand
 
 ### Spawning
 
-Can spawn in Night of the Undead Raids, a natural gunner mob spawn, or in a gunner patrol.
+Can spawn in <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Night-Of-The-Undead-Raid">Night Of The Undead Raid</a>, a natural gunner mob spawn, or in a gunner patrol.
 
 Spawns with the following weapons:
 
@@ -29,10 +29,13 @@ JEG Tags:     Undead, Fire
 
 ### Drops
 
-Drops include regular husk drops, as well as:
-
-* Pistol Ammo
+* Husk drops\
+\---
+* Equipped Weapon
+* Equipped Armor\
+\---
 * Handmade Shell
-* Equipped Gun
+* Pistol Ammo\
+\---
 * Turtle Shell (if Elite)
 * Raid Flare (Night of the Undead)
