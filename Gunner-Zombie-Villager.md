@@ -6,7 +6,7 @@ A zombie villager with a gun in hand
 
 ### Spawning
 
-Can spawn in Night of the Undead Raids, a natural gunner mob spawn, or in a gunner patrol.
+Can spawn in <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Night-Of-The-Undead-Raid">Night Of The Undead Raid</a>, a natural gunner mob spawn, or a gunner patrol.
 
 Spawns with the following weapons:
 
@@ -29,10 +29,14 @@ JEG Tags:     Undead
 
 ### Drops
 
-Drops include regular zombie villager drops, as well as:
 
-* Pistol Ammo
-* Handmade Shell
+* Regular Zombie Villager drops\
+\---
 * Equipped Gun
+* Equipped Armor\
+\---
+* Handmade Shell
+* Pistol Ammo\
+\---
 * Turtle Shell (if Elite)
 * Raid Flare (Night of the Undead)
