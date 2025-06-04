@@ -39,7 +39,11 @@ Gunmetal Grit can be obtained by recycling Granite, which can later be smelt on 
 ### Gunnite
 In order to get the highest-tiered guns from JEG, you will new Gunnite Ingots, which can be crafted inside the Gunmetal Workbench, under the Miscellaneous tab. Gunnite Ingots are used to make the Gunnite Workbench, which contains the Strongest firearms of JEG.
 
-<p align="center"><img src="https://imgur.com/lB6KIZO.png" alr="Gunnite Recipe"></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/2d166bb4-7a8e-4273-a290-aa27d91f6b79" alr="Gunnite Recipe"></p>
+
+<!-- old link: <p align="center"><img src="https://imgur.com/lB6KIZO.png" alr="Gunnite Recipe"></p>  -->
+
+
 
 
 ### Spectre Guns
@@ -57,7 +61,11 @@ _<p align="center">This is the Holy Shotgun.</p>_
 
 Both of these Guns, as well as their Ammo require a Special Material called "Ectoplasm".
 
-<p align="center"><img src="https://imgur.com/l5wIteq.png" alr="Ectoplasm"></p>
+
+<p align="center"><img src="https://github.com/user-attachments/assets/7288e3f0-9c37-4f9a-ae25-fd270d4c4cca" alr="Ectoplasm"></p>
+
+<!--  old link: <p align="center"><img src="https://imgur.com/l5wIteq.png" alr="Ectoplasm"></p> -->
+
 
 Ectoplasm can be obtained a couple ways. The two Mobs that play a key role in getting Ectoplasm are the Ghoul and Boo!
 
