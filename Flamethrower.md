@@ -1,4 +1,4 @@
-![[Flamethrower]]()
+![Flamethrower]()
 
 ### Obtaining
 
