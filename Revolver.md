@@ -23,7 +23,7 @@ Max Ammo:      8
 
 ### Technical
 ```
-ReloadType:     Handloaded
+ReloadType:     Manual
 Firerate:       400 RPM
 Durability:     128
 Grip:           One-Handed
