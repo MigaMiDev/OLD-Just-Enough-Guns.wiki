@@ -1,3 +1,5 @@
+![Blossom Rifle]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
