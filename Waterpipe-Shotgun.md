@@ -27,11 +27,12 @@ ReloadType:     Handloaded
 Firerate:       150 RPM
 Durability:     128
 Grip:           Two-Handed
-Spread:         ???
+SpreadMult:     15.0
+CameraKick:     0.5
 
 Pellet Count:   18
 Damage/Pellet:  ~1.1
-"shooterPushback": -0.4
+Pushback:       -0.4
 ```
 
 ### Available Attachments
