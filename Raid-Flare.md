@@ -5,7 +5,7 @@ same item as flare, just has an NBT tag
 
 ### Commands
 
-Using commands, it is possible to obtain a Raid Flare of any faction, including ones not made by the mod dev.
+Using commands, it is possible to obtain a Raid Flare of any faction, including custom ones.
 
 The below shows examples of how a Raid Flare of any JEG faction can be obtained with commands (replace the value after "Raid:" with the faction's respective id):
 
