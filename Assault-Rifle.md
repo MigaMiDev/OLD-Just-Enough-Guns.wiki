@@ -28,7 +28,7 @@ Firerate:       400 RPM
 Durability:     384
 Grip:           Two-Handed
 SpreadMult:     4.0
-CamKick:        0.22
+CameraKick:     0.22
 ```
 
 ### Available Attachments
