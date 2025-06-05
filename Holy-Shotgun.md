@@ -30,8 +30,8 @@ Grip:           Two-Handed
 SpreadMult:     8.0
 CameraKick:     0.5
 
-Pellet Count:      10
-Damage/Pellet:     2
+Pellet Count:   10
+Damage/Pellet:  2
 "damageReduceOverLife": true
 ```
 
