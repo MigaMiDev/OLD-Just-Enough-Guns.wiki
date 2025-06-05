@@ -30,7 +30,8 @@ ReloadType:     Single Item
 Firerate:       1200 RPM
 Durability:     1024
 Grip:           Two-Handed
-Spread:         ???
+SpreadMult:     20.0
+CameraKick:     0.15
 
 OverheatTime:   7.5 seconds
 Pellet Count:   3
