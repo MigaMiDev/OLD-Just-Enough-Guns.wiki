@@ -28,12 +28,12 @@ ReloadType:     Inventory Fed
 Firerate:       120
 Durability:     128
 Grip:           Two-Handed
-Spread:         ???
+SpreadMult:     None
+CameraKick:     0.1
 
 Max Pullback:   1 second
-Headshot Multiplier: 2.5
+HeadshotMult:   2.5x
 Silenced Weapon
-No Spread
 ```
 
 ### Available Attachments
