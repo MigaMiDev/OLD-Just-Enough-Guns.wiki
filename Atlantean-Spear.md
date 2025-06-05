@@ -33,6 +33,7 @@ CameraKick:     0.5
 
 FireTimer:      0.75 seconds
 CanFireUnderwater: true
+Hold to Fire
 ```
 
 ### Available Attachments
