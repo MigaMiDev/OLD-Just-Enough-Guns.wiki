@@ -26,7 +26,8 @@ ReloadType:     Magazine
 Firerate:       600 RPM
 Durability:     480
 Grip:           Two-Handed
-Spread:         ???
+SpreadMult:     1.5
+CamKick:        0.33
 ```
 
 ### Available Attachments
