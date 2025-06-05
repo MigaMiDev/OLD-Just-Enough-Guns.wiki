@@ -27,7 +27,8 @@ ReloadType:     Handloaded
 Firerate:       400 RPM
 Durability:     128
 Grip:           One-Handed
-Spread:         ???
+SpreadMult:     3.0
+CamKick:        0.33
 ```
 
 ### Available Attachments
