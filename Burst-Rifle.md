@@ -29,7 +29,7 @@ Firerate:       600 RPM
 Durability:     640
 Grip:           Two-Handed
 SpreadMult:     2.0
-CamKick:        0.15
+CameraKick:     0.15
 
 Burst Amount:   3 Rounds
 Burst Delay:    6 Ticks/Burst
