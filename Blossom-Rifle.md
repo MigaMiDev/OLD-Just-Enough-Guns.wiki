@@ -12,26 +12,32 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 20 Ectoplasm
 ```
 
-### Technical
+### Basic Info
 ```
-Firemode:          Automatic
-Damage:            6.75 Health
+Fire Mode:     Automatic
+Ammo Type:     Spectre Round
+Damage:        6.75
+Advantage:     Undead
+Max Ammo:      30
 ```
 
-### Ammunition
+
+### Technical
 ```
-Type:              Spectre Round
-Capacity:          30 Rounds
-Advantage:         Undead
-Reload Type:       Magazine
+ReloadType:     Magazine
+Firerate:       600 RPM
+Durability:     512
+Grip:           Two-Handed
+SpreadMult:     3.0
+CameraKick:     0.25
 ```
 
 ### Available Attachments
 ```
-Magazine:          Any
 Scope:             Any
-Stock:             Any
 Barrel:            Any
+Stock:             Any
 Underbarrel:       Any
-Sidebarrel:        None
+Magazine:          Any
+Special:           None
 ```
