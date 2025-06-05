@@ -1,7 +1,8 @@
+![Holy Shotgun]()
+
 ### Obtaining
 
 Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Gunnite-Workbench">Gunnite Workbench</a>
-
 
 ### Crafting Materials
 ```
@@ -11,24 +12,27 @@ Can be crafted at the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wi
 20 Ectoplasm
 ```
 
+### Basic Info
+```
+Fire Mode:     Semi-Automatic
+Ammo Type:     Spectre Round
+Damage:        20
+Advantage:     Undead
+Max Ammo:      8
+```
+
 ### Technical
 ```
-Firemode:          Semi-Auto
-Damage:            20 Health
-Firerate:          85 RPM
-Grip:              Two-Handed
-Durability:        384
+ReloadType:     Manual
+Firerate:       85 RPM
+Durability:     384
+Grip:           Two-Handed
+SpreadMult:     8.0
+CameraKick:     0.5
 
 Pellet Count:      10
 Damage/Pellet:     2
-```
-
-### Ammunition
-```
-Type:              Spectre Round
-Capacity:          8 Rounds
-Advantage:         Undead
-Reload Type:       Handloaded
+"damageReduceOverLife": true
 ```
 
 ### Available Attachments
@@ -40,3 +44,6 @@ Underbarrel:       Any
 Magazine:          None
 Special:           None
 ```
+
+### Gallery
+![placeholder]()
