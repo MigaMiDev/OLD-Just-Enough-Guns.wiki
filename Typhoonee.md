@@ -1,28 +1,49 @@
+![Typhoonee]()
+
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
+Can be obtained by killing an Elder Guardian.
 
+### Crafting Materials
+```
+1 Heart of the Sea
+24 Prismarine Shard
+12 Prismarine Crystals
+20 Scrap
+```
+
+### Basic Info
+```
+Fire Mode:     Pulse
+Ammo Type:     Water Bucket
+Damage:        10
+Advantage:     Fire
+Max Ammo:      8
+```
 
 ### Technical
 ```
-Firemode:          Pulse
-Damage:            10 Health
-```
+ReloadType:     Single-Item
+Firerate:       37.5 RPM
+Durability:     128
+Grip:           Two-Handed
+SpreadMult:     None
+CameraKick:     0.5
 
-### Ammunition
-```
-Type:              Water Bucket
-Capacity:          8 Rounds
-Advantage:         Fire
-Reload Type:       Handloaded
+FireTimer:      0.75 seconds
+CanFireUnderwater: true
+Hold to Fire
 ```
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             None
-Stock:             None
 Barrel:            None
+Stock:             None
 Underbarrel:       None
-Sidebarrel:        None
+Magazine:          None
+Special:           None
 ```
+
+### Gallery
+![placeholder]()
