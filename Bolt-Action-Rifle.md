@@ -28,7 +28,8 @@ ReloadType:     Handloaded
 Firerate:       ~42 RPM
 Durability:     384
 Grip:           Two-Handed
-Spread:         ???
+SpreadMult:     0.25
+CameraKick:     0.25
 ```
 
 ### Available Attachments
