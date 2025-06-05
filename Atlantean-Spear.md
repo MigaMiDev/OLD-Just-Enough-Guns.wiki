@@ -1,37 +1,49 @@
+![Atlantean Spear]()
+
 ### Obtaining
 
-Can be obtained via the <a href="https://github.com/AlanorMiga/Just-Enough-Guns/wiki/Scrap-Workbench">Scrap Workbench</a>
-
+Can be found in Shipwreck chests.
 
 ### Crafting Materials
 ```
-24 Iron Ingots
-18 Gunmetal Ingots
-16 Wooden Planks
-1 Lever
+1 Trident
+12 Gold Ingot
+8 Prismarine Shard
+2 Prismarine Crystals
 15 Scrap
+```
+
+### Basic Info
+```
+Fire Mode:     Semi-Automatic
+Ammo Type:     Water Bomb
+Damage:        10
+Advantage:     Fire
+Max Ammo:      6
 ```
 
 ### Technical
 ```
-Firemode:          Semi-Auto
-Damage:            10 Health
-```
+ReloadType:     Manual
+Firerate:       37.5 RPM
+Durability:     128
+Grip:           Two-Handed
+SpreadMult:     None
+CameraKick:     0.5
 
-### Ammunition
-```
-Type:              Water Bomb
-Capacity:          6 Rounds
-Advantage:         Fire
-Reload Type:       Handloaded
+FireTimer:      0.75 seconds
+CanFireUnderwater: true
 ```
 
 ### Available Attachments
 ```
-Magazine:          None
 Scope:             None
-Stock:             None
 Barrel:            None
+Stock:             None
 Underbarrel:       None
-Sidebarrel:        None
+Magazine:          None
+Special:           None
 ```
+
+### Gallery
+![placeholder]()
